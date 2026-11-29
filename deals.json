@@ -1,101 +1,131 @@
 {
-  "updated_at": "2026-11-28T23:44:16.010989+00:00",
+  "updated_at": "2026-11-29T07:38:57.737909+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20376345-dyson-ball-animal-origin-corded-vacuum-blue-iron-new-199-99-free-s-h-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Dyson Ball Animal Origin Corded Vacuum Cleaner (Blue/Iron) $190 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 190.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20376345-dyson-ball-animal-origin-corded-vacuum-blue-iron-new-199-99-free-s-h-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454982
-    },
-    {
-      "id": "https://slickdeals.net/f/20410815-9-piece-magic-bullet-250w-personal-blender-20-15-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "9-Pc Magic Bullet 250W Essential Personal Blender $20.15 + Free Pickup",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Kitchen Appliances",
-      "channel": "online",
-      "location": "",
-      "price": 20.15,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20410815-9-piece-magic-bullet-250w-personal-blender-20-15-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454982
-    },
-    {
-      "id": "https://slickdeals.net/f/20429460-79-99-milwaukee-m18-2-gallon-wet-dry-vacuum-0880-20-tool-only-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Milwaukee 18V Cordless Wet/Dry Vacuum (Tool Only) $80 + Free S/H for Prime Members",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 80.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20429460-79-99-milwaukee-m18-2-gallon-wet-dry-vacuum-0880-20-tool-only-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454982
-    },
-    {
-      "id": "https://slickdeals.net/f/20425215-65-hisense-qd5-hi-qled-series-4k-uhd-smart-roku-tv-2026-280-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "65\" Hisense QD5 Hi-QLED Series 4K UHD Smart Roku TV (2026) $280 + Free S&H",
+      "id": "https://slickdeals.net/f/20432451-apple-airpods-max-2-usb-c-various-399-best-buy-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones (Various) $399 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 280.0,
+      "price": 399.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20425215-65-hisense-qd5-hi-qled-series-4k-uhd-smart-roku-tv-2026-280-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20432451-apple-airpods-max-2-usb-c-various-399-best-buy-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454983
+      "created": 1795937936928
     },
     {
-      "id": "https://slickdeals.net/f/20401173-midea-5-1-cu-ft-garage-ready-chest-freezer-convertible-to-refrigerator-white-99-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "5.1-Cu Ft Midea Garage Ready Chest Freezer Convertible to Refrigerator $99 + Free Pickup",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Kitchen Appliances",
-      "channel": "online",
-      "location": "",
-      "price": 99.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20401173-midea-5-1-cu-ft-garage-ready-chest-freezer-convertible-to-refrigerator-white-99-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454983
-    },
-    {
-      "id": "https://slickdeals.net/f/20417691-399-99-best-buy-samsung-75-class-u7900-series-uhd-4k-smart-tizen-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "75\" Samsung U7900 Series UHD 4K Smart Tizen TV (2026) $400 + Free S&H",
+      "id": "https://slickdeals.net/f/20411460-65-tcl-qm6k-qd-mini-led-4k-144hz-smart-tv-w-google-tv-499-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "65\" TCL QM6K QD-Mini LED 4K Ultra HD Google Smart TV (2025) $500 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 400.0,
+      "price": 500.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20417691-399-99-best-buy-samsung-75-class-u7900-series-uhd-4k-smart-tizen-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20411460-65-tcl-qm6k-qd-mini-led-4k-144hz-smart-tv-w-google-tv-499-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454983
+      "created": 1795937936928
     },
     {
-      "id": "https://slickdeals.net/f/20336820-eufy-security-solocam-e42-4k-solar-camera-1-cam-100-4-cam-w-homebase-3-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "eufy Security SoloCam E42 4K Solar Camera: 4-Cam w/ HomeBase $430, 1-Cam $100 + Free S&H",
+      "id": "https://slickdeals.net/f/20429106-lenovo-yoga-tab-plus-gen-2-tablet-13-4k-144hz-touch-snapdragon-8-elite-12gb-lpddr5-256gb-ufs-4-w-keyboard-stylus-675-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Lenovo Yoga Tab Plus Gen 2 Tablet: Snapdragon 8 Elite, 13\" 3.8K, 12GB, 256GB $666 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 666.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20429106-lenovo-yoga-tab-plus-gen-2-tablet-13-4k-144hz-touch-snapdragon-8-elite-12gb-lpddr5-256gb-ufs-4-w-keyboard-stylus-675-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20429871-199-99-ninja-dualbrew-prestige-espresso-coffee-maker-cfn801?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Ninja DualBrew Prestige Espresso & Grounds Coffee Maker $170 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Kitchen Appliances",
+      "channel": "online",
+      "location": "",
+      "price": 170.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20429871-199-99-ninja-dualbrew-prestige-espresso-coffee-maker-cfn801?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20431209-sennheiser-hd-650-open-back-over-ear-audiophile-headphones-249-95-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Sennheiser HD 650 Audiophile Hi-Res Open Back Dynamic Headphones $250 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 250.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20431209-sennheiser-hd-650-open-back-over-ear-audiophile-headphones-249-95-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20424120-7-oz-active-mold-mildew-stain-remover-gel-cleaner-11-02-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "7-Oz ACTIVE Mold & Mildew Stain Remover Gel Cleaner $11 w/ S&S",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 11.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20424120-7-oz-active-mold-mildew-stain-remover-gel-cleaner-11-02-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20431479-rsl-speedwoofer-10e-300w-rms-10-subwoofer-speaker-black-or-white-305-40-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "RSL Speedwoofer 10E 300W RMS 10” Subwoofer Speaker (Black or White) $305.40 & More + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 305.4,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20431479-rsl-speedwoofer-10e-300w-rms-10-subwoofer-speaker-black-or-white-305-40-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20416410-27-samsung-odyssey-oled-g6-g61sh-qd-oled-2560x1440-qhd-240hz-gaming-monitor-375-23-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "27\" Samsung Odyssey G61SH 2560x1440 QD-OLED 240Hz Gaming Monitor $375.25 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 375.25,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20416410-27-samsung-odyssey-oled-g6-g61sh-qd-oled-2560x1440-qhd-240hz-gaming-monitor-375-23-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20417415-49-deco-gear-5120x1440-1500r-curved-monitor-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "49\" Deco Gear 5120×1440 120Hz Dual QHD Curved VA Monitor $430 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
@@ -103,85 +133,115 @@
       "location": "",
       "price": 430.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20336820-eufy-security-solocam-e42-4k-solar-camera-1-cam-100-4-cam-w-homebase-3-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20417415-49-deco-gear-5120x1440-1500r-curved-monitor-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909454983
+      "created": 1795937936928
     },
     {
-      "id": "https://slickdeals.net/f/20430516-insignia-40-class-f40-series-led-full-hd-smart-fire-tv-84-98?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "INSIGNIA 40\" Class F40 Series LED Full HD Smart Fire TV - $84.98",
+      "id": "https://slickdeals.net/f/20421408-energy-take-classic-5-1-channel-home-theater-speaker-system-149-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Energy Take Classic 5.1 Channel Home Theater Speaker System $149 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 149.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20421408-energy-take-classic-5-1-channel-home-theater-speaker-system-149-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937936928
+    },
+    {
+      "id": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$17.99: Logitech G203 Wired Gaming Mouse for Laptop & Computer, 8,000 DPI - Black at Amazon",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 84.98,
+      "price": 17.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20430516-insignia-40-class-f40-series-led-full-hd-smart-fire-tv-84-98?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909455451
+      "created": 1795937937353
     },
     {
-      "id": "https://slickdeals.net/f/20430441-lenovo-legion-5i-15-3-oled-wqxga-165hz-gaming-laptop-intel-core-ultra-7-251hx-nvidia-rtx-5070-16gb-ram-1tb-ssd-eclipse-black-best-buy-1599-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Lenovo Legion 5i 15.3\" OLED WQXGA 165Hz Gaming Laptop Intel Core Ultra 7 251HX NVIDIA RTX 5070 16GB RAM 1TB SSD Eclipse Black - Best Buy $1599.99",
+      "id": "https://slickdeals.net/f/20432730-jbl-tune-flex-true-wireless-anc-earbuds-black-39-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "JBL Tune Flex True Wireless ANC Earbuds (Black) $39.95 + Free Shipping",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 1599.99,
+      "price": 39.95,
       "original": 0,
-      "url": "https://slickdeals.net/f/20430441-lenovo-legion-5i-15-3-oled-wqxga-165hz-gaming-laptop-intel-core-ultra-7-251hx-nvidia-rtx-5070-16gb-ram-1tb-ssd-eclipse-black-best-buy-1599-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20432730-jbl-tune-flex-true-wireless-anc-earbuds-black-39-95-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909455452
+      "created": 1795937937354
     },
     {
-      "id": "https://slickdeals.net/f/20430438-18-ft-gorilla-aluminum-multi-position-ladder-w-tool-hangers-300-lb-load-capacity-type-ia-duty-rating-129-home-depot?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "18-ft Gorilla Aluminum Multi-Position Ladder w/ Tool Hangers, 300 lb Load Capacity, Type IA Duty Rating $129 @Home depot",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 129.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20430438-18-ft-gorilla-aluminum-multi-position-ladder-w-tool-hangers-300-lb-load-capacity-type-ia-duty-rating-129-home-depot?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909455452
-    },
-    {
-      "id": "https://slickdeals.net/f/20430435-tcl-65-qm7l-sqd-mini-led-qled-4k-144hz-smart-google-tv-65qm7l-797-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "TCL 65\" QM7L SQD-Mini LED QLED 4K 144Hz Smart Google TV 65QM7L $797.99 - Amazon",
+      "id": "https://slickdeals.net/f/20432712-64-99-asus-a501-rog-pelta-wireless-rgb-over-ear-gaming-headset-for-pc-mac-ps5-ps4-and-switch-black-at-bestbuy?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$64.99: ASUS A501 ROG Pelta Wireless RGB Over-Ear Gaming Headset for PC/Mac, PS5, PS4 and Switch (Black) at BestBuy",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 797.99,
+      "price": 64.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20430435-tcl-65-qm7l-sqd-mini-led-qled-4k-144hz-smart-google-tv-65qm7l-797-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20432712-64-99-asus-a501-rog-pelta-wireless-rgb-over-ear-gaming-headset-for-pc-mac-ps5-ps4-and-switch-black-at-bestbuy?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909455452
+      "created": 1795937937354
     },
     {
-      "id": "https://slickdeals.net/f/20430411-in-store-only-corsair-3500x-rs-r-argb-tempered-glass-atx-mid-tower-computer-case-69-99-micro-center?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "In-Store Only - Corsair 3500X RS-R ARGB Tempered Glass ATX Mid-Tower Computer Case $69.99 - Micro Center",
+      "id": "https://slickdeals.net/f/20432700-vaio-14-aluminum-laptop-intel-ultra-7-155h-32gb-lpddr5-2tb-ssd-899?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "VAIO 14\" Aluminum Laptop: Intel Ultra 7 155H, 32GB LPDDR5, 2TB SSD $899",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
-      "channel": "in-store",
-      "location": "Store varies — verify locally",
-      "price": 69.99,
+      "channel": "online",
+      "location": "",
+      "price": 899.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20430411-in-store-only-corsair-3500x-rs-r-argb-tempered-glass-atx-mid-tower-computer-case-69-99-micro-center?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20432700-vaio-14-aluminum-laptop-intel-ultra-7-155h-32gb-lpddr5-2tb-ssd-899?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909455452
+      "created": 1795937937354
+    },
+    {
+      "id": "https://slickdeals.net/f/20432691-34-msi-mag-346cq-uwqhd-1440p-va-180hz-curved-gaming-monitor-229-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "34\" MSI MAG 346CQ UWQHD 1440p VA 180Hz Curved Gaming Monitor $229.99 + Free Shipping",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 229.99,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20432691-34-msi-mag-346cq-uwqhd-1440p-va-180hz-curved-gaming-monitor-229-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937937354
+    },
+    {
+      "id": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "A House for a Mouse: Oscar the Mouse + 3 other free Kindle Books",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20419920-what-s-left-is-hope-free-kindle-ebook?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -196,7 +256,7 @@
       "url": "https://slickdeals.net/f/20419920-what-s-left-is-hope-free-kindle-ebook?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +271,7 @@
       "url": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +286,7 @@
       "url": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20414925-vertical-drop-heroes-hd-steam-0-00?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +301,7 @@
       "url": "https://slickdeals.net/f/20414925-vertical-drop-heroes-hd-steam-0-00?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20406060-for-prime-members-amazon-luna-digital-games-arcadia-fallen?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +316,7 @@
       "url": "https://slickdeals.net/f/20406060-for-prime-members-amazon-luna-digital-games-arcadia-fallen?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20405634-free-epic-store-games-bread-fred-pc-firestone-idle-clicker-online-rpg-pc-a-tiny-sticker-tale-ios-android-11-26-12-03?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +331,7 @@
       "url": "https://slickdeals.net/f/20405634-free-epic-store-games-bread-fred-pc-firestone-idle-clicker-online-rpg-pc-a-tiny-sticker-tale-ios-android-11-26-12-03?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20401353-the-very-hungry-spider-3-more-free-kindle-kids-books?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +346,7 @@
       "url": "https://slickdeals.net/f/20401353-the-very-hungry-spider-3-more-free-kindle-kids-books?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20395932-ps-plus-december-tony-hawk-s-pro-skater-3-4-dragon-ball-xenoverse-2-amnesia-the-bunker-free-for-ps-plus-members-12-1-to-1-4?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +361,7 @@
       "url": "https://slickdeals.net/f/20395932-ps-plus-december-tony-hawk-s-pro-skater-3-4-dragon-ball-xenoverse-2-amnesia-the-bunker-free-for-ps-plus-members-12-1-to-1-4?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20390649-count-the-dinosaurs-a-fun-puzzle-book-gift-for-kids-3-more-free-kids-books?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +376,7 @@
       "url": "https://slickdeals.net/f/20390649-count-the-dinosaurs-a-fun-puzzle-book-gift-for-kids-3-more-free-kids-books?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20387880-free-kindle-william-shatner-tekwar-the-tekwar-series-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +391,7 @@
       "url": "https://slickdeals.net/f/20387880-free-kindle-william-shatner-tekwar-the-tekwar-series-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20376387-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +406,7 @@
       "url": "https://slickdeals.net/f/20376387-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20371281-moss-ai-free-gmail-google-calendar-app-for-iphone-free-until-jan-1?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +421,7 @@
       "url": "https://slickdeals.net/f/20371281-moss-ai-free-gmail-google-calendar-app-for-iphone-free-until-jan-1?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20348973-ymmv-google-wallet-earn-google-play-credit?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +436,7 @@
       "url": "https://slickdeals.net/f/20348973-ymmv-google-wallet-earn-google-play-credit?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20347884-for-prime-members-amazon-luna-digital-games-werewolf-the-apocalypse-earthblood-clem?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +451,7 @@
       "url": "https://slickdeals.net/f/20347884-for-prime-members-amazon-luna-digital-games-werewolf-the-apocalypse-earthblood-clem?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20346222-free-epic-store-games-mark-of-the-deep-pc-lonesome-village-ios-android-11-19-11-26?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +466,7 @@
       "url": "https://slickdeals.net/f/20346222-free-epic-store-games-mark-of-the-deep-pc-lonesome-village-ios-android-11-19-11-26?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20336094-contractor-the-clean-up-part-ii-free-on-epic-store-ends-dec-2nd?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +481,7 @@
       "url": "https://slickdeals.net/f/20336094-contractor-the-clean-up-part-ii-free-on-epic-store-ends-dec-2nd?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20330490-burger-king-100-free-crowns?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +496,7 @@
       "url": "https://slickdeals.net/f/20330490-burger-king-100-free-crowns?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20318976-collection-of-20-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,7 +511,7 @@
       "url": "https://slickdeals.net/f/20318976-collection-of-20-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20298693-for-prime-members-amazon-luna-digital-games-jurassic-world-evolution-2-radiolight?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -466,7 +526,7 @@
       "url": "https://slickdeals.net/f/20298693-for-prime-members-amazon-luna-digital-games-jurassic-world-evolution-2-radiolight?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20298624-10-000-free-gta-vi-games-via-kick?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -481,7 +541,7 @@
       "url": "https://slickdeals.net/f/20298624-10-000-free-gta-vi-games-via-kick?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20288535-free-summit-club-plus-membership-for-military-members?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -496,7 +556,7 @@
       "url": "https://slickdeals.net/f/20288535-free-summit-club-plus-membership-for-military-members?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20286348-mozilla-firefox-browser-free-vpn-with-unlimited-data-through-january-31-2027?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -511,7 +571,7 @@
       "url": "https://slickdeals.net/f/20286348-mozilla-firefox-browser-free-vpn-with-unlimited-data-through-january-31-2027?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20283369-list-of-free-kindle-books-from-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -526,7 +586,7 @@
       "url": "https://slickdeals.net/f/20283369-list-of-free-kindle-books-from-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     },
     {
       "id": "https://slickdeals.net/f/20283174-the-rig-a-starmap-to-murder-free-on-steam-now-requires-vr-headset?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -541,22 +601,7 @@
       "url": "https://slickdeals.net/f/20283174-the-rig-a-starmap-to-murder-free-on-steam-now-requires-vr-headset?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
-    },
-    {
-      "id": "https://slickdeals.net/f/20281947-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Collection of Free Kindle eBooks",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20281947-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1795909456010
+      "created": 1795937937737
     }
   ]
 }

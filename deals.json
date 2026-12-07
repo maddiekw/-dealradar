@@ -1,217 +1,187 @@
 {
-  "updated_at": "2026-12-07T00:20:47.997772+00:00",
+  "updated_at": "2026-12-07T13:44:54.663384+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20485605-target-via-gift-card-11-128gb-apple-ipad-air-wi-fi-tablet-w-m4-chip-600-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Target via Gift Card: 11\" 128GB Apple iPad Air Wi-Fi Tablet w/ M4 Chip $600 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 600.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20485605-target-via-gift-card-11-128gb-apple-ipad-air-wi-fi-tablet-w-m4-chip-600-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20482896-jbl-quantum-100m2-wired-gaming-headset-w-detachable-mic-black-or-white-24-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "JBL Quantum 100M2 Wired Gaming Headset (Black or White) $24.95",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 24.95,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20482896-jbl-quantum-100m2-wired-gaming-headset-w-detachable-mic-black-or-white-24-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20484837-sennheiser-hd-600-circumaural-headphones-219-95?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Sennheiser HD 600 Open-Back Dynamic Wired Circumaural Headphones $220 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 220.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20484837-sennheiser-hd-600-circumaural-headphones-219-95?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20488713-11-128gb-apple-ipad-air-wi-fi-tablet-w-m4-599-99-fs-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "11\" Apple iPad Air Tablet: M4, 128GB, Wi-Fi (Space Gray) $600 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 600.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20488713-11-128gb-apple-ipad-air-wi-fi-tablet-w-m4-599-99-fs-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20475759-home-depot-clearance-stanley-6-in-1-multi-bit-screwdriver-2-09?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Select Home Depot Stores: Stanley 6-in-1 Multi-Bit Screwdriver (Yellow Handle) from $1.75 (In-Store Only)",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Home Goods",
-      "channel": "in-store",
-      "location": "Store varies — verify locally",
-      "price": 1.75,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20475759-home-depot-clearance-stanley-6-in-1-multi-bit-screwdriver-2-09?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20488362-14-2-apple-macbook-pro-laptop-m4-pro-12-core-24gb-ram-512gb-ssd-space-black-1559-20-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "14.2\" Apple MacBook Pro Laptop: M4 Pro 12-Core, 24GB RAM, 512GB SSD (Space Black) $1559.20 + Free S&H w/ Prime",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 1559.2,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20488362-14-2-apple-macbook-pro-laptop-m4-pro-12-core-24gb-ram-512gb-ssd-space-black-1559-20-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
-    },
-    {
-      "id": "https://slickdeals.net/f/20486886-116-99-kitchenaid-kgm-all-metal-grain-mill-attachment-for-kitchenaid-stand-mixers-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "KitchenAid KGM All Metal Grain Mill Stand Mixer Attachment $117 + Free S&H",
+      "id": "https://slickdeals.net/f/20490423-ninja-bl660-professional-compact-blender-w-72oz-pitcher-2x-16oz-to-go-cups-89-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Ninja BL660 Professional Compact Blender w/ 72oz Pitcher, 2x 16oz To-Go Cups $90 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Kitchen Appliances",
       "channel": "online",
       "location": "",
-      "price": 117.0,
+      "price": 90.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20486886-116-99-kitchenaid-kgm-all-metal-grain-mill-attachment-for-kitchenaid-stand-mixers-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20490423-ninja-bl660-professional-compact-blender-w-72oz-pitcher-2x-16oz-to-go-cups-89-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846956
+      "created": 1796651093761
     },
     {
-      "id": "https://slickdeals.net/f/20376345-dyson-ball-animal-origin-corded-vacuum-cleaner-blue-iron-153-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Dyson Ball Animal Origin Corded Vacuum Cleaner (Blue/Iron) $153 + Free S&H",
+      "id": "https://slickdeals.net/f/20489721-2-pack-cccei-modular-wall-mount-power-tool-drill-organizer-rack-red-27-92-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "2-Pk CCCEI Modular Wall Mount Power Tool & Drill Organizer (Red) $27.90",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 153.0,
+      "price": 27.9,
       "original": 0,
-      "url": "https://slickdeals.net/f/20376345-dyson-ball-animal-origin-corded-vacuum-cleaner-blue-iron-153-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20489721-2-pack-cccei-modular-wall-mount-power-tool-drill-organizer-rack-red-27-92-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846957
+      "created": 1796651093762
     },
     {
-      "id": "https://slickdeals.net/f/20487378-polaroid-now-2nd-generation-i-type-instant-film-camera-blue-70-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Polaroid Now 2nd Generation i-Type Instant Film Camera $70.80 + Free S&H",
+      "id": "https://slickdeals.net/f/20482665-ozark-trail-folding-hard-arm-camping-chair-w-carry-bag-cup-holder-dark-blue-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Ozark Trail Folding Hard-Arm Camping Chair w/ Carry Bag & Cup Holder (Dark Blue) $10",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
-      "category": "Electronics",
+      "category": "Furniture",
       "channel": "online",
       "location": "",
-      "price": 70.8,
+      "price": 10.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20487378-polaroid-now-2nd-generation-i-type-instant-film-camera-blue-70-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20482665-ozark-trail-folding-hard-arm-camping-chair-w-carry-bag-cup-holder-dark-blue-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846957
+      "created": 1796651093762
     },
     {
-      "id": "https://slickdeals.net/f/20487657-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H",
+      "id": "https://slickdeals.net/f/20489784-first-alert-kitchen-fire-extinguisher-12-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "First Alert Standard Kitchen Use Fire Extinguisher $13",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
-      "category": "Electronics",
+      "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 149.0,
+      "price": 13.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20487657-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20489784-first-alert-kitchen-fire-extinguisher-12-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602846957
+      "created": 1796651093762
     },
     {
-      "id": "https://slickdeals.net/f/20488938-lg-32u631a-b-32-inch-ips-qhd-100hz-usb-c-15w-computer-monitor-2560x1440-hdr10-5ms-srgb-99-typ-lg-switch-reader-mode-flicker-safe-169-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "LG 32U631A-B 32-inch IPS QHD 100Hz USB-C 15W Computer Monitor | (2560x1440), HDR10, 5ms, sRGB 99% (Typ.), LG Switch, Reader Mode, Flicker Safe $169.99",
+      "id": "https://slickdeals.net/f/20491158-29-fs-prime-woot-black-decker-4-slice-toaster-oven-stainless-steel-to1700sg-standard-type-no-air-fryer?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$29 FS PRIME WOOT BLACK+DECKER 4 Slice Toaster Oven Stainless Steel TO1700SG (Standard type, no air fryer)",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
+      "category": "Kitchen Appliances",
       "channel": "online",
       "location": "",
-      "price": 169.99,
+      "price": 29.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20488938-lg-32u631a-b-32-inch-ips-qhd-100hz-usb-c-15w-computer-monitor-2560x1440-hdr10-5ms-srgb-99-typ-lg-switch-reader-mode-flicker-safe-169-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20491158-29-fs-prime-woot-black-decker-4-slice-toaster-oven-stainless-steel-to1700sg-standard-type-no-air-fryer?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847520
+      "created": 1796651094215
     },
     {
-      "id": "https://slickdeals.net/f/20488914-99-99-target-shark-navigator-swivel-pro-upright-vacuum-12-cleaning-path-anti-allergen-complete-seal-nv181-red?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "$99.99, Target, Shark Navigator Swivel Pro Upright Vacuum 12\" Cleaning Path Anti-Allergen Complete Seal NV181 Red",
+      "id": "https://slickdeals.net/f/20491110-fanttik-slim-v8-apex-cordless-car-vacuum-air-duster-52-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster $52 + Free Shipping",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 99.99,
+      "price": 52.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20488914-99-99-target-shark-navigator-swivel-pro-upright-vacuum-12-cleaning-path-anti-allergen-complete-seal-nv181-red?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20491110-fanttik-slim-v8-apex-cordless-car-vacuum-air-duster-52-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847520
+      "created": 1796651094215
     },
     {
-      "id": "https://slickdeals.net/f/20488881-5w-glocusent-clip-on-led-gooseneck-reading-lamp-w-remote-white-or-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "5W Glocusent Clip-On LED Gooseneck Reading Lamp w/ Remote (White or Black) $9.99 + Free Shipping w/ Prime or on $35+",
+      "id": "https://slickdeals.net/f/20491086-airtok-pet-air-purifier-for-home-large-room-up-to-2240-ft-in-1-hr-ap2801-hepa-with-washable-pre-filter-aqi-display-auto-mode-sleep-mode-for-pets-dust-pollen-44-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "AIRTOK Pet Air Purifier for Home Large Room Up to 2240 Ft² in 1 Hr, AP2801 HEPA with Washable Pre-Filter, AQI Display, AUTO Mode & Sleep Mode, For Pets, Dust, Pollen $44.99",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 9.99,
+      "price": 44.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20488881-5w-glocusent-clip-on-led-gooseneck-reading-lamp-w-remote-white-or-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20491086-airtok-pet-air-purifier-for-home-large-room-up-to-2240-ft-in-1-hr-ap2801-hepa-with-washable-pre-filter-aqi-display-auto-mode-sleep-mode-for-pets-dust-pollen-44-99?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847521
+      "created": 1796651094215
     },
     {
-      "id": "https://slickdeals.net/f/20488815-sony-bravia-theater-u-wireless-wearable-tv-speaker-with-bluetooth-ht-an7-198?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Sony BRAVIA Theater U Wireless Wearable TV Speaker with Bluetooth HT-AN7 $198",
+      "id": "https://slickdeals.net/f/20491068-lenovo-ideapad-slim-3-2026-15-3-touchscreen-ryzen-5-125-8gb-lpddr5-512gb-ssd-419-99-free-shipping-walmart?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Lenovo IdeaPad Slim 3 (2026): 15.3\" Touchscreen, Ryzen 5 125, 8GB LPDDR5, 512GB SSD $419.99 + Free Shipping @ Walmart",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 198.0,
+      "price": 419.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20488815-sony-bravia-theater-u-wireless-wearable-tv-speaker-with-bluetooth-ht-an7-198?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20491068-lenovo-ideapad-slim-3-2026-15-3-touchscreen-ryzen-5-125-8gb-lpddr5-512gb-ssd-419-99-free-shipping-walmart?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847521
+      "created": 1796651094215
+    },
+    {
+      "id": "https://slickdeals.net/f/20491041-ymmv-home-depot-18v-cordless-led-work-light-tool-only-20?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "ymmv home Depot 18V Cordless LED Work Light (Tool Only) $20",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Home Goods",
+      "channel": "in-store",
+      "location": "Store varies — verify locally",
+      "price": 20.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20491041-ymmv-home-depot-18v-cordless-led-work-light-tool-only-20?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796651094216
+    },
+    {
+      "id": "https://slickdeals.net/f/20491035-ymmv-home-depot-ridgid-18v-2-0-ah-lithium-ion-battery?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "ymmv home Depot Ridgid 18V 2.0 Ah Lithium-Ion Battery",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Home Goods",
+      "channel": "in-store",
+      "location": "Store varies — verify locally",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20491035-ymmv-home-depot-ridgid-18v-2-0-ah-lithium-ion-battery?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796651094216
+    },
+    {
+      "id": "https://slickdeals.net/f/20490810-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Collection of 25+ Free Kindle eBooks",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20490810-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796651094663
+    },
+    {
+      "id": "https://slickdeals.net/f/20489580-grateful-dead-30-days-of-dead-2026-album-digital-mp3-download-free?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Grateful Dead: 30 Days of Dead 2026 Album (Digital MP3 Download) Free",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20489580-grateful-dead-30-days-of-dead-2026-album-digital-mp3-download-free?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20487801-shotx-video-clip-editor-ios-app-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +196,7 @@
       "url": "https://slickdeals.net/f/20487801-shotx-video-clip-editor-ios-app-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20485857-free-ebook-on-amazon-time-bomb-climate-change-and-environmental-catastrophe?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +211,7 @@
       "url": "https://slickdeals.net/f/20485857-free-ebook-on-amazon-time-bomb-climate-change-and-environmental-catastrophe?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20485809-free-ebook-on-amazon-the-secret-journeys-of-the-golden-hinde-a-time-portal-a-ship-of-secrets-a-crown-in-peril?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +226,7 @@
       "url": "https://slickdeals.net/f/20485809-free-ebook-on-amazon-the-secret-journeys-of-the-golden-hinde-a-time-portal-a-ship-of-secrets-a-crown-in-peril?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20482230-chicken-shoot-xmas-edition-pcdd-gog-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +241,7 @@
       "url": "https://slickdeals.net/f/20482230-chicken-shoot-xmas-edition-pcdd-gog-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20480550-free-personalized-santa-video?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +256,7 @@
       "url": "https://slickdeals.net/f/20480550-free-personalized-santa-video?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20476143-free-jak-and-daxter-25th-anniversary-ps5-avatars-jak-daxter-keira-maia-via-code?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +271,7 @@
       "url": "https://slickdeals.net/f/20476143-free-jak-and-daxter-25th-anniversary-ps5-avatars-jak-daxter-keira-maia-via-code?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20474121-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +286,7 @@
       "url": "https://slickdeals.net/f/20474121-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20469450-starship-troopers-extermination-free-weekend?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +301,7 @@
       "url": "https://slickdeals.net/f/20469450-starship-troopers-extermination-free-weekend?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20469207-for-prime-members-amazon-luna-digital-games-warhammer-40-000-space-marine-master-crafted-edition-bloodshed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +316,7 @@
       "url": "https://slickdeals.net/f/20469207-for-prime-members-amazon-luna-digital-games-warhammer-40-000-space-marine-master-crafted-edition-bloodshed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20468193-mafia-hotel-free-on-epic-store-ends-dec-7th?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +331,7 @@
       "url": "https://slickdeals.net/f/20468193-mafia-hotel-free-on-epic-store-ends-dec-7th?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20468136-free-epic-store-games-strange-antiquities-pc-hidden-around-the-world-ios-android-12-03-12-10?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +346,7 @@
       "url": "https://slickdeals.net/f/20468136-free-epic-store-games-strange-antiquities-pc-hidden-around-the-world-ios-android-12-03-12-10?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20460579-free-per-view-a-charlie-brown-christmas-for-apple-accounts-12-12-and-13-no-subscription-or-commitment-of-any-kind-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +361,7 @@
       "url": "https://slickdeals.net/f/20460579-free-per-view-a-charlie-brown-christmas-for-apple-accounts-12-12-and-13-no-subscription-or-commitment-of-any-kind-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20456673-ruins-to-fortress-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +376,7 @@
       "url": "https://slickdeals.net/f/20456673-ruins-to-fortress-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20456022-nintendo-switch-digital-download-of-pirates-all-aboard-with-newsletter-signup?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +391,7 @@
       "url": "https://slickdeals.net/f/20456022-nintendo-switch-digital-download-of-pirates-all-aboard-with-newsletter-signup?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20455362-the-last-horizon-books-1-4-of-5-are-free-kindle-edition-by-will-wight?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +406,7 @@
       "url": "https://slickdeals.net/f/20455362-the-last-horizon-books-1-4-of-5-are-free-kindle-edition-by-will-wight?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20453079-free-kindle-books-december-2026-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,7 +421,7 @@
       "url": "https://slickdeals.net/f/20453079-free-kindle-books-december-2026-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20446368-poems-by-xiomara?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -466,7 +436,7 @@
       "url": "https://slickdeals.net/f/20446368-poems-by-xiomara?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20442978-free-ebook-on-amazon-cerwin-s-orphans-the-ascension-saga-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -481,7 +451,7 @@
       "url": "https://slickdeals.net/f/20442978-free-ebook-on-amazon-cerwin-s-orphans-the-ascension-saga-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20442807-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -496,7 +466,7 @@
       "url": "https://slickdeals.net/f/20442807-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -511,7 +481,7 @@
       "url": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -526,7 +496,7 @@
       "url": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -541,7 +511,7 @@
       "url": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     },
     {
       "id": "https://slickdeals.net/f/20414925-vertical-drop-heroes-hd-steam-0-00?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -556,37 +526,7 @@
       "url": "https://slickdeals.net/f/20414925-vertical-drop-heroes-hd-steam-0-00?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
-    },
-    {
-      "id": "https://slickdeals.net/f/20406060-for-prime-members-amazon-luna-digital-games-arcadia-fallen?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "For Prime Members - Amazon Luna Digital Games: Arcadia Fallen",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20406060-for-prime-members-amazon-luna-digital-games-arcadia-fallen?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
-    },
-    {
-      "id": "https://slickdeals.net/f/20405634-free-epic-store-games-bread-fred-pc-firestone-idle-clicker-online-rpg-pc-a-tiny-sticker-tale-ios-android-11-26-12-03?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Free Epic Store Games - Bread & Fred (PC), Firestone – Idle Clicker Online RPG (PC), A Tiny Sticker Tale (iOS, Android) - (11/26 - 12/03)",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20405634-free-epic-store-games-bread-fred-pc-firestone-idle-clicker-online-rpg-pc-a-tiny-sticker-tale-ios-android-11-26-12-03?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796602847997
+      "created": 1796651094663
     }
   ]
 }

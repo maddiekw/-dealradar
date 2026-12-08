@@ -1,127 +1,232 @@
 {
-  "updated_at": "2026-12-08T04:27:51.479273+00:00",
+  "updated_at": "2026-12-08T18:42:43.142994+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20495358-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-1000-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD $1000 + Free S&H",
+      "id": "https://slickdeals.net/f/20497242-249-99-65-insignia-f50-series-led-4k-uhd-smart-fire-tv-w-voice-remote-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "65\" Insignia F50 Series LED 4K UHD Smart Fire TV w/ Voice Remote $250 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 1000.0,
+      "price": 250.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495358-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-1000-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20497242-249-99-65-insignia-f50-series-led-4k-uhd-smart-fire-tv-w-voice-remote-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070326
+      "created": 1796755362411
     },
     {
-      "id": "https://slickdeals.net/f/20490702-soundcore-c50i-by-anker-open-ear-clip-on-earbuds-various-colors-from-34-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Soundcore by Anker C50i True Wireless Clip-On Earbuds (Various Colors) from $35",
+      "id": "https://slickdeals.net/f/20492406-ryobi-vacuum-accessory-kit-with-extension-wand-hose-crevice-tool-and-floorhead-compatible-with-pblhv701-and-pcl705-19-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Ryobi Hand Vacuum Accessory Kit w/ Extension Wand, Hose, Crevice Tool & Floorhead $20 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 20.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20492406-ryobi-vacuum-accessory-kit-with-extension-wand-hose-crevice-tool-and-floorhead-compatible-with-pblhv701-and-pcl705-19-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755362411
+    },
+    {
+      "id": "https://slickdeals.net/f/20493360-asus-expertcenter-pn54-s1-mini-desktop-amd-ryzen-5-220-2025-16gb-memory-512gb-ssd-storage-black-549-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "ASUS ExpertCenter PN54-S1 Mini PC: AMD Ryzen 5 220, 16GB RAM, 512GB SSD $550 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 35.0,
+      "price": 550.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20490702-soundcore-c50i-by-anker-open-ear-clip-on-earbuds-various-colors-from-34-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20493360-asus-expertcenter-pn54-s1-mini-desktop-amd-ryzen-5-220-2025-16gb-memory-512gb-ssd-storage-black-549-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070326
+      "created": 1796755362411
     },
     {
-      "id": "https://slickdeals.net/f/20495664-kenmore-1-1-cu-ft-1000w-countertop-microwave-w-digital-display-black-50?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Kenmore 1.1 cu ft. 1000W Countertop Microwave w/ Digital Display (Black) $50",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Kitchen Appliances",
+      "id": "https://slickdeals.net/f/20493015-49-samsung-odyssey-g93sc-dqhd-qd-oled-240hz-ultrawide-curved-monitor-854-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "49\" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor $855 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 50.0,
+      "price": 855.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495664-kenmore-1-1-cu-ft-1000w-countertop-microwave-w-digital-display-black-50?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20493015-49-samsung-odyssey-g93sc-dqhd-qd-oled-240hz-ultrawide-curved-monitor-854-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070888
+      "created": 1796755362411
     },
     {
-      "id": "https://slickdeals.net/f/20495646-lenovo-loq-15-3-wuxga-ips-165hz-ai-powered-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-luna-grey-1199-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Lenovo LOQ 15.3\" WUXGA IPS 165Hz AI-Powered Gaming Notebook AMD Ryzen 7 250 16GB RAM 512GB SSD NVIDIA GeForce RTX 5060 Luna Grey $1199.99",
+      "id": "https://slickdeals.net/f/20492118-apple-airpods-max-wireless-over-ear-headphones-w-usb-c-from-378-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Apple AirPods Max Wireless Over-Ear Headphones w/ USB-C from $378 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 378.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20492118-apple-airpods-max-wireless-over-ear-headphones-w-usb-c-from-378-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755362411
+    },
+    {
+      "id": "https://slickdeals.net/f/20499417-apple-macbook-air-m5-laptop-15-16gb-memory-512gb-ssd-1199-13-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Apple Macbook Air M5 Laptop: 15\" 16GB Memory/512GB SSD $1199, 13\" 16GB Memory/512GB SSD $999 & More @Best buy",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 1199.99,
+      "price": 1199.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495646-lenovo-loq-15-3-wuxga-ips-165hz-ai-powered-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-luna-grey-1199-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20499417-apple-macbook-air-m5-laptop-15-16gb-memory-512gb-ssd-1199-13-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070888
+      "created": 1796755362775
     },
     {
-      "id": "https://slickdeals.net/f/20495631-pinmoco-47-tv-stand-for-tvs-up-to-55-gaming-entertainment-center-with-led-lights-black-75-98?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Pinmoco 47'' TV Stand for TVs up to 55\", Gaming Entertainment Center with LED Lights, Black $75.98",
+      "id": "https://slickdeals.net/f/20499405-189-99-samsung-32-viewfinity-s7-s71h-4k-uhd-ips-high-resolution-monitor-with-hdr10-black?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$189.99 Samsung 32\" ViewFinity S7 S71H 4K UHD IPS High Resolution Monitor with HDR10 - Black",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 75.98,
+      "price": 189.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495631-pinmoco-47-tv-stand-for-tvs-up-to-55-gaming-entertainment-center-with-led-lights-black-75-98?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20499405-189-99-samsung-32-viewfinity-s7-s71h-4k-uhd-ips-high-resolution-monitor-with-hdr10-black?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070889
+      "created": 1796755362775
     },
     {
-      "id": "https://slickdeals.net/f/20495586-birdfy-solar-powered-smart-bird-feeder-camera-with-lifetime-free-bird-id-44-99-ac-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Birdfy Solar Powered Smart Bird Feeder Camera with Lifetime Free Bird ID $44.99 AC + FREE SHIPPING",
+      "id": "https://slickdeals.net/f/20499381-soundcore-by-anker-q31i-adaptive-noise-cancelling-over-ear-headphones-various-colors-59-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Soundcore by Anker Q31i, Adaptive Noise Cancelling Over-Ear Headphones (Various Colors) $59.99",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 44.99,
+      "price": 59.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495586-birdfy-solar-powered-smart-bird-feeder-camera-with-lifetime-free-bird-id-44-99-ac-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20499381-soundcore-by-anker-q31i-adaptive-noise-cancelling-over-ear-headphones-various-colors-59-99?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070889
+      "created": 1796755362775
     },
     {
-      "id": "https://slickdeals.net/f/20495577-martex-6-piece-ringspun-cotton-towel-set-dark-grey-16-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Martex 6-Piece Ringspun Cotton Towel Set (Dark Grey) $16 + Free Shipping w/ Prime or on $35+",
+      "id": "https://slickdeals.net/f/20499378-sammicinco-wireless-hidden-camera-1080p-hd-19-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "SAMMICINCO Wireless Hidden Camera 1080P HD - $19.99 after coupon",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
+      "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 16.0,
+      "price": 19.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495577-martex-6-piece-ringspun-cotton-towel-set-dark-grey-16-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20499378-sammicinco-wireless-hidden-camera-1080p-hd-19-99-after-coupon?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070889
+      "created": 1796755362775
     },
     {
-      "id": "https://slickdeals.net/f/20495565-12-ft-vivantia-christmas-skeleton-costume-accessories-9-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "12-Ft Vivantia Christmas Skeleton Costume Accessories $9.99",
+      "id": "https://slickdeals.net/f/20499372-189-99-acer-nitro-gaming-31-5-curved-wqhd-180hz-1ms-freesync-premium-gaming-monitor-displayport-hdmi-x2-black?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$189.99 Acer Nitro Gaming 31.5\" Curved WQHD 180Hz 1ms FreeSync Premium Gaming Monitor (DisplayPort, HDMI x2) - Black",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
+      "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 9.99,
+      "price": 189.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20495565-12-ft-vivantia-christmas-skeleton-costume-accessories-9-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20499372-189-99-acer-nitro-gaming-31-5-curved-wqhd-180hz-1ms-freesync-premium-gaming-monitor-displayport-hdmi-x2-black?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704070890
+      "created": 1796755362775
+    },
+    {
+      "id": "https://slickdeals.net/f/20499354-apple-ipad-air-m4-wi-fi-wi-fi-cellular-13-from-799-11-from-599-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Apple iPad Air M4 (Wi-Fi/Wi-Fi+Cellular): 13\" from $799, 11\" from $599 @Best Buy",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 799.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20499354-apple-ipad-air-m4-wi-fi-wi-fi-cellular-13-from-799-11-from-599-best-buy?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755362775
+    },
+    {
+      "id": "https://slickdeals.net/f/20499330-699-apple-11-inch-ipad-air-m4-chip-wi-fi-256gb-space-gray-669?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "$699 Apple 11-inch iPad Air M4 chip Wi-Fi 256GB - Space Gray $669",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 699.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20499330-699-apple-11-inch-ipad-air-m4-chip-wi-fi-256gb-space-gray-669?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755362776
+    },
+    {
+      "id": "https://slickdeals.net/f/20498448-back-then-ps5-digital-download-free-via-playstation-store?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Back Then (PS5 Digital Download) FREE via PlayStation Store",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20498448-back-then-ps5-digital-download-free-via-playstation-store?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755363142
+    },
+    {
+      "id": "https://slickdeals.net/f/20497671-list-of-free-kindle-books-from-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "List of FREE Kindle Books From Amazon",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20497671-list-of-free-kindle-books-from-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755363142
+    },
+    {
+      "id": "https://slickdeals.net/f/20494941-11-free-nintendo-switch-games-during-switchmas-2026?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "11 FREE Nintendo Switch Games During Switchmas 2026",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20494941-11-free-nintendo-switch-games-during-switchmas-2026?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20493438-julai-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -136,7 +241,7 @@
       "url": "https://slickdeals.net/f/20493438-julai-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071478
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20493420-zi-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -151,7 +256,7 @@
       "url": "https://slickdeals.net/f/20493420-zi-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071478
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20490810-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -166,7 +271,7 @@
       "url": "https://slickdeals.net/f/20490810-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071478
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20489580-grateful-dead-30-days-of-dead-2026-album-digital-mp3-download-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -181,7 +286,7 @@
       "url": "https://slickdeals.net/f/20489580-grateful-dead-30-days-of-dead-2026-album-digital-mp3-download-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071478
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20487801-shotx-video-clip-editor-ios-app-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -196,7 +301,7 @@
       "url": "https://slickdeals.net/f/20487801-shotx-video-clip-editor-ios-app-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20485857-free-ebook-on-amazon-time-bomb-climate-change-and-environmental-catastrophe?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +316,7 @@
       "url": "https://slickdeals.net/f/20485857-free-ebook-on-amazon-time-bomb-climate-change-and-environmental-catastrophe?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20485809-free-ebook-on-amazon-the-secret-journeys-of-the-golden-hinde-a-time-portal-a-ship-of-secrets-a-crown-in-peril?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +331,7 @@
       "url": "https://slickdeals.net/f/20485809-free-ebook-on-amazon-the-secret-journeys-of-the-golden-hinde-a-time-portal-a-ship-of-secrets-a-crown-in-peril?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20482230-chicken-shoot-xmas-edition-pcdd-gog-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +346,7 @@
       "url": "https://slickdeals.net/f/20482230-chicken-shoot-xmas-edition-pcdd-gog-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20480550-free-personalized-santa-video?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +361,7 @@
       "url": "https://slickdeals.net/f/20480550-free-personalized-santa-video?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20476143-free-jak-and-daxter-25th-anniversary-ps5-avatars-jak-daxter-keira-maia-via-code?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +376,7 @@
       "url": "https://slickdeals.net/f/20476143-free-jak-and-daxter-25th-anniversary-ps5-avatars-jak-daxter-keira-maia-via-code?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20474121-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +391,7 @@
       "url": "https://slickdeals.net/f/20474121-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20469450-starship-troopers-extermination-free-weekend?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +406,7 @@
       "url": "https://slickdeals.net/f/20469450-starship-troopers-extermination-free-weekend?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20469207-for-prime-members-amazon-luna-digital-games-warhammer-40-000-space-marine-master-crafted-edition-bloodshed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +421,7 @@
       "url": "https://slickdeals.net/f/20469207-for-prime-members-amazon-luna-digital-games-warhammer-40-000-space-marine-master-crafted-edition-bloodshed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20468193-mafia-hotel-free-on-epic-store-ends-dec-7th?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +436,7 @@
       "url": "https://slickdeals.net/f/20468193-mafia-hotel-free-on-epic-store-ends-dec-7th?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20468136-free-epic-store-games-strange-antiquities-pc-hidden-around-the-world-ios-android-12-03-12-10?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +451,7 @@
       "url": "https://slickdeals.net/f/20468136-free-epic-store-games-strange-antiquities-pc-hidden-around-the-world-ios-android-12-03-12-10?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20460579-free-per-view-a-charlie-brown-christmas-for-apple-accounts-12-12-and-13-no-subscription-or-commitment-of-any-kind-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +466,7 @@
       "url": "https://slickdeals.net/f/20460579-free-per-view-a-charlie-brown-christmas-for-apple-accounts-12-12-and-13-no-subscription-or-commitment-of-any-kind-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20456673-ruins-to-fortress-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +481,7 @@
       "url": "https://slickdeals.net/f/20456673-ruins-to-fortress-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20456022-nintendo-switch-digital-download-of-pirates-all-aboard-with-newsletter-signup?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +496,7 @@
       "url": "https://slickdeals.net/f/20456022-nintendo-switch-digital-download-of-pirates-all-aboard-with-newsletter-signup?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20455362-the-last-horizon-books-1-4-of-5-are-free-kindle-edition-by-will-wight?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +511,7 @@
       "url": "https://slickdeals.net/f/20455362-the-last-horizon-books-1-4-of-5-are-free-kindle-edition-by-will-wight?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20453079-free-kindle-books-december-2026-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +526,7 @@
       "url": "https://slickdeals.net/f/20453079-free-kindle-books-december-2026-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20442978-free-ebook-on-amazon-cerwin-s-orphans-the-ascension-saga-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +541,7 @@
       "url": "https://slickdeals.net/f/20442978-free-ebook-on-amazon-cerwin-s-orphans-the-ascension-saga-book-1?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     },
     {
       "id": "https://slickdeals.net/f/20442807-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,52 +556,7 @@
       "url": "https://slickdeals.net/f/20442807-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
-    },
-    {
-      "id": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "A House for a Mouse: Oscar the Mouse + 3 other free Kindle Books",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20431917-a-house-for-a-mouse-oscar-the-mouse-3-other-free-kindle-books?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
-    },
-    {
-      "id": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Collection of 30+ Free Kindle eBooks",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20415279-collection-of-30-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
-    },
-    {
-      "id": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Dead Age 2 (GOG - DRM free)",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20415108-dead-age-2-gog-drm-free?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1796704071479
+      "created": 1796755363142
     }
   ]
 }

@@ -1,202 +1,67 @@
 {
-  "updated_at": "2026-12-18T19:49:27.055447+00:00",
+  "updated_at": "2026-12-19T00:38:20.615896+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones $399 + Free S&H",
+      "id": "https://slickdeals.net/f/20554869-cricket-wireless-128gb-apple-iphone-16e-locked-3-months-of-supreme-unlimited-plan-for-180-with-port-in?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Cricket Wireless: 128GB Apple iPhone 16e (Locked) + 3-Mo. Supreme Unlimited Plan $180 w/ Port-In + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 399.0,
+      "price": 180.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20554869-cricket-wireless-128gb-apple-iphone-16e-locked-3-months-of-supreme-unlimited-plan-for-180-with-port-in?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
+      "created": 1797640699472
     },
     {
-      "id": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "HP OmniBook X 16 Laptop: 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB DDR5, 512GB $750 + Free S&H",
+      "id": "https://slickdeals.net/f/20491110-fanttik-slim-v8-apex-cordless-car-vacuum-air-duster-52-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Fanttik Slim V8 Apex 4-in-1 Cordless Car Vacuum (4 Colors) $52 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 750.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
-    },
-    {
-      "id": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 999.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
-    },
-    {
-      "id": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Acer Predator Orion Gaming PC: Ultra 7 265KF, 16GB DDR5, RTX 5060 Ti, 1TB SSD $1280 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 1280.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
-    },
-    {
-      "id": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "14\" Lenovo Yoga 7a 2-in-1 Laptop: FHD+ OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB $800 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 800.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
-    },
-    {
-      "id": "https://slickdeals.net/f/20553654-sns-ac-10-17-or-9-32-62-ct-finish-powerball-ultimate-quantum-infinity-shine-dishwasher-tabs-fresh-at-amazon-16-4-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "62-Ct Finish Powerball Ultimate Quantum Infinity Shine Dishwasher Tabs (Fresh) $10.15 w/ S&S",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Kitchen Appliances",
-      "channel": "online",
-      "location": "",
-      "price": 10.15,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20553654-sns-ac-10-17-or-9-32-62-ct-finish-powerball-ultimate-quantum-infinity-shine-dishwasher-tabs-fresh-at-amazon-16-4-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366316
-    },
-    {
-      "id": "https://slickdeals.net/f/20556366-16-pack-10-stypop-reusable-christmas-gift-bags-with-tissue-paper-8-99-1-78-each-free-shipping-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "16-Pack 10\" STYPOP Reusable Christmas Gift Bags with Tissue Paper $8.99 ($1.78 Each) + Free Shipping w/ Prime or $35+",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 8.99,
+      "price": 52.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20556366-16-pack-10-stypop-reusable-christmas-gift-bags-with-tissue-paper-8-99-1-78-each-free-shipping-w-prime-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20491110-fanttik-slim-v8-apex-cordless-car-vacuum-air-duster-52-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
+      "created": 1797640699472
     },
     {
-      "id": "https://slickdeals.net/f/20556348-netgear-nighthawk-rs600-tri-band-wifi-7-router-be18000-10g-port-349-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "NETGEAR Nighthawk RS600 Tri-Band WiFi 7 Router (BE18000, 10G Port) $349.99",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
+      "id": "https://slickdeals.net/f/20514312-49-cmf-by-nothing-headphone-pro-anc-wireless-headphones-light-grey-dark-grey-light-green-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "CMF by Nothing Headphone Pro ANC Wireless Headphones $49 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 349.99,
+      "price": 49.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20556348-netgear-nighthawk-rs600-tri-band-wifi-7-router-be18000-10g-port-349-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20514312-49-cmf-by-nothing-headphone-pro-anc-wireless-headphones-light-grey-dark-grey-light-green-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
+      "created": 1797640699472
     },
     {
-      "id": "https://slickdeals.net/f/20556327-26-artgar-real-touch-indoor-outdoor-artificial-pine-christmas-wreath-various-from-13-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "26\" Artgar Real Touch Indoor/Outdoor Artificial Pine Christmas Wreath (Various) from $13.99 + Free Shipping w/ Prime or on $35+",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 13.99,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20556327-26-artgar-real-touch-indoor-outdoor-artificial-pine-christmas-wreath-various-from-13-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
-    },
-    {
-      "id": "https://slickdeals.net/f/20556324-asus-rog-swift-27-dual-mode-2k-540hz-hd-720hz-oled-0-02ms-gaming-monitor-with-freesync-premium-pro-and-hdr-20th-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "ASUS - ROG Swift 27\" Dual Mode (2K 540Hz, HD 720Hz) OLED 0.02ms Gaming Monitor with FreeSync Premium Pro and HDR - 20th Edition",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
+      "id": "https://slickdeals.net/f/20557038-vampire-party-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Vampire Party (PCDD/Steam) FREE",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
       "channel": "online",
       "location": "",
       "price": null,
       "original": 0,
-      "url": "https://slickdeals.net/f/20556324-asus-rog-swift-27-dual-mode-2k-540hz-hd-720hz-oled-0-02ms-gaming-monitor-with-freesync-premium-pro-and-hdr-20th-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20557038-vampire-party-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
-    },
-    {
-      "id": "https://slickdeals.net/f/20556312-passau-10w-ip67-waterproof-portable-bluetooth-speaker-gray-9-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Passau 10W IP67 Waterproof Portable Bluetooth Speaker (Gray) $9.49 + Free Shipping w/ Prime or on $35+",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 9.49,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20556312-passau-10w-ip67-waterproof-portable-bluetooth-speaker-gray-9-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
-    },
-    {
-      "id": "https://slickdeals.net/f/20556306-oil-change-bundle-7qt-plastic-drain-pan-long-reach-funnel-7-pk-autocraft-shop-towels-permatex-orange-hand-cleaner-7-free-s-h-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Oil Change Bundle: 7qt Plastic Drain Pan, Long Reach Funnel, 7-Pk Autocraft Shop Towels & Permatex Orange Hand Cleaner $7 + Free S&H on $35+",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 7.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20556306-oil-change-bundle-7qt-plastic-drain-pan-long-reach-funnel-7-pk-autocraft-shop-towels-permatex-orange-hand-cleaner-7-free-s-h-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366688
-    },
-    {
-      "id": "https://slickdeals.net/f/20556264-lacoste-home-logo-patch-100-cotton-pique-bath-robe-various-34-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Lacoste Home Logo Patch 100% Cotton Pique Bath Robe (Various) $34.99",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 34.99,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20556264-lacoste-home-logo-patch-100-cotton-pique-bath-robe-various-34-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623366689
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20555193-plateup-epic-games-store-pc-game-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +76,7 @@
       "url": "https://slickdeals.net/f/20555193-plateup-epic-games-store-pc-game-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +91,7 @@
       "url": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +106,7 @@
       "url": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +121,7 @@
       "url": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20554014-the-jungle-book-a-classic-adventure-of-nature-and-belonging-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +136,7 @@
       "url": "https://slickdeals.net/f/20554014-the-jungle-book-a-classic-adventure-of-nature-and-belonging-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20553999-the-count-of-monte-cristo-alexandre-dumas-grapevine-press-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +151,7 @@
       "url": "https://slickdeals.net/f/20553999-the-count-of-monte-cristo-alexandre-dumas-grapevine-press-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20553993-the-complete-novels-mark-twain-american-classics-of-humor-adventure-social-satire-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +166,7 @@
       "url": "https://slickdeals.net/f/20553993-the-complete-novels-mark-twain-american-classics-of-humor-adventure-social-satire-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20550249-for-prime-members-amazon-luna-digital-games-the-coma-2b-catacomb?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +181,7 @@
       "url": "https://slickdeals.net/f/20550249-for-prime-members-amazon-luna-digital-games-the-coma-2b-catacomb?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20548698-free-epic-store-games-my-time-at-sandrock-pc-the-dark-meadow-ios-android-12-17-12-18?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +196,7 @@
       "url": "https://slickdeals.net/f/20548698-free-epic-store-games-my-time-at-sandrock-pc-the-dark-meadow-ios-android-12-17-12-18?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20545749-apple-tv-three-month-free-trial-on-fire?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +211,7 @@
       "url": "https://slickdeals.net/f/20545749-apple-tv-three-month-free-trial-on-fire?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20540481-courier-of-the-dead-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +226,7 @@
       "url": "https://slickdeals.net/f/20540481-courier-of-the-dead-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20539326-chatgpt-for-teachers-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +241,7 @@
       "url": "https://slickdeals.net/f/20539326-chatgpt-for-teachers-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20537937-brimstone-brawlers-free-on-steam?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +256,7 @@
       "url": "https://slickdeals.net/f/20537937-brimstone-brawlers-free-on-steam?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20537907-bunnyhop-free-on-epic-store-ends-dec-31st?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +271,7 @@
       "url": "https://slickdeals.net/f/20537907-bunnyhop-free-on-epic-store-ends-dec-31st?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20533251-prime-members-007-first-light-cloud-streaming-via-amazon-luna-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +286,7 @@
       "url": "https://slickdeals.net/f/20533251-prime-members-007-first-light-cloud-streaming-via-amazon-luna-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20529315-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +301,7 @@
       "url": "https://slickdeals.net/f/20529315-collection-of-25-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20528847-umbra-lumen-tulpa-now-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,7 +316,7 @@
       "url": "https://slickdeals.net/f/20528847-umbra-lumen-tulpa-now-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20520699-palworld-steam-free-play-weekend-until-12pm-on-12-14?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -466,7 +331,7 @@
       "url": "https://slickdeals.net/f/20520699-palworld-steam-free-play-weekend-until-12pm-on-12-14?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20517867-epic-games-free-epic-extras-free-cosmetic-packs-exclusive-perks-and-more?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -481,7 +346,7 @@
       "url": "https://slickdeals.net/f/20517867-epic-games-free-epic-extras-free-cosmetic-packs-exclusive-perks-and-more?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20514294-for-prime-members-amazon-luna-digital-games-abriss-build-to-destroy?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -496,7 +361,7 @@
       "url": "https://slickdeals.net/f/20514294-for-prime-members-amazon-luna-digital-games-abriss-build-to-destroy?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20512725-pinlody-midnight-gold-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -511,7 +376,7 @@
       "url": "https://slickdeals.net/f/20512725-pinlody-midnight-gold-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20512053-rocket-league-free-yuletide-frost-boost-epic-games?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -526,7 +391,7 @@
       "url": "https://slickdeals.net/f/20512053-rocket-league-free-yuletide-frost-boost-epic-games?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20510295-skull-and-bones-deluxe-edition-horn-pc-epic-games-digital-download-free-via-epic-games-valid-thru-12-17?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -541,7 +406,7 @@
       "url": "https://slickdeals.net/f/20510295-skull-and-bones-deluxe-edition-horn-pc-epic-games-digital-download-free-via-epic-games-valid-thru-12-17?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     },
     {
       "id": "https://slickdeals.net/f/20509419-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -556,22 +421,7 @@
       "url": "https://slickdeals.net/f/20509419-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
-    },
-    {
-      "id": "https://slickdeals.net/f/20499669-escape-initiative-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Escape Initiative (PCDD/Steam) FREE",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20499669-escape-initiative-pcdd-steam-free?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1797623367055
+      "created": 1797640700615
     }
   ]
 }

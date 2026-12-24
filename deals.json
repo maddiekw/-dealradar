@@ -1,172 +1,187 @@
 {
-  "updated_at": "2026-12-23T19:05:40.679114+00:00",
+  "updated_at": "2026-12-24T01:32:08.001473+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20564361-national-tree-company-6-5-unlit-dunhill-fir-artificial-christmas-tree-w-stand-62-66-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "National Tree Company 6.5' Unlit Dunhill Fir Artificial Christmas Tree $62.65 + Free S/H",
+      "id": "https://slickdeals.net/f/20579844-pair-energy-connoisseur-cb-10-bookshelf-speakers-69-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Energy Connoisseur CB-10 Bookshelf Speakers (Pair) $69 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Furniture",
+      "channel": "online",
+      "location": "",
+      "price": 69.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20579844-pair-energy-connoisseur-cb-10-bookshelf-speakers-69-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075926872
+    },
+    {
+      "id": "https://slickdeals.net/f/20580642-19-20-fandango-25-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "$25 Fandango at Home eGift Card (Email Delivery) $19.20",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 62.65,
+      "price": 25.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20564361-national-tree-company-6-5-unlit-dunhill-fir-artificial-christmas-tree-w-stand-62-66-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20580642-19-20-fandango-25-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052739383
+      "created": 1798075926872
     },
     {
-      "id": "https://slickdeals.net/f/20573109-12-pack-14-oz-arm-and-hammer-baking-soda-fridge-n-freezer-odor-absorber-9-75-w-s-s-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "12-Pk 14-Oz ARM & HAMMER Baking Soda Fridge-n-Freezer Odor Absorber $9.75 w/ S&S",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Kitchen Appliances",
-      "channel": "online",
-      "location": "",
-      "price": 9.75,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20573109-12-pack-14-oz-arm-and-hammer-baking-soda-fridge-n-freezer-odor-absorber-9-75-w-s-s-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052739383
-    },
-    {
-      "id": "https://slickdeals.net/f/20577789-frutpunch-inflatable-camping-sleeping-pad-w-built-in-pillow-foot-pump-green-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "FrutPunch Inflatable Camping Sleeping Pad w/ Built-In Pillow & Foot Pump $11.50",
+      "id": "https://slickdeals.net/f/20580204-refurb-roborock-qx-revo-robot-vacuum-mop-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 11.5,
+      "price": 180.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20577789-frutpunch-inflatable-camping-sleeping-pad-w-built-in-pillow-foot-pump-green-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20580204-refurb-roborock-qx-revo-robot-vacuum-mop-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052739383
+      "created": 1798075926872
     },
     {
-      "id": "https://slickdeals.net/f/20573955-3-in-1-tneltueb-cordless-lumbar-support-massage-pillow-23-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "TNELTUEB 3-in-1 Cordless Lumbar Support Massage Pillow $24 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Home Goods",
-      "channel": "online",
-      "location": "",
-      "price": 24.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20573955-3-in-1-tneltueb-cordless-lumbar-support-massage-pillow-23-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052739383
-    },
-    {
-      "id": "https://slickdeals.net/f/20575437-walmart-stores-at-t-prepaid-128gb-apple-iphone-16e-locked-w-1-month-of-service-244-new-lines-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Walmart Stores: AT&T Prepaid 128GB Apple iPhone 16e (Locked) w/ 1-Month of Service $244 (New Lines Only)",
+      "id": "https://slickdeals.net/f/20578254-bogo-bosch-router-table-with-free-router?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Bosch Adjustable MDF Router Table + 12 Amp 2.25 HP Variable Speed Fixed Router $249 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 244.0,
+      "price": 249.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20575437-walmart-stores-at-t-prepaid-128gb-apple-iphone-16e-locked-w-1-month-of-service-244-new-lines-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20578254-bogo-bosch-router-table-with-free-router?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052739383
+      "created": 1798075926873
     },
     {
-      "id": "https://slickdeals.net/f/20579964-amazon-basics-6-quart-enameled-cast-iron-dutch-oven-w-lid-green-29-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Amazon Basics 6-Quart Enameled Cast Iron Dutch Oven w/ Lid (Green) $29.99 + Free Shipping w/ Prime or $6 Fee per Order",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Kitchen Appliances",
-      "channel": "online",
-      "location": "",
-      "price": 29.99,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20579964-amazon-basics-6-quart-enameled-cast-iron-dutch-oven-w-lid-green-29-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
-    },
-    {
-      "id": "https://slickdeals.net/f/20579949-innocn-32-inch-4k-hdr400-ips-usb-c-monitor-for-macbook-mac-mini-pc-laptop-299-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "INNOCN 32-inch 4K HDR400 IPS USB C Monitor for MacBook, Mac mini–PC Laptop $299.99",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
+      "id": "https://slickdeals.net/f/20580393-eumadove-iphone-17-pro-translucent-matte-case-2-colors-from-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "EUMADOVE iPhone 17 Pro Translucent Matte Case (2 Colors) from $2.99",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 299.99,
+      "price": 2.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20579949-innocn-32-inch-4k-hdr400-ips-usb-c-monitor-for-macbook-mac-mini-pc-laptop-299-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20580393-eumadove-iphone-17-pro-translucent-matte-case-2-colors-from-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
+      "created": 1798075926873
     },
     {
-      "id": "https://slickdeals.net/f/20579937-c-c-california-soft-microfiber-comforter-any-size-various-colors-18-99-free-pickup-at-macys-or-free-shipping-on-39?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "C&C California Soft Microfiber Comforter: (Any Size, Various Colors) $18.99 + Free Pickup at Macys or Free Shipping on $39+",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
+      "id": "https://slickdeals.net/f/20579214-home-accents-holiday-7-5-ft-summit-twinkling-pine-led-pre-lit-tree-t12-49-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "7.5' Home Accents Holiday Summit Pine LED Pre-Lit Artificial Christmas Tree $49.75 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 18.99,
+      "price": 49.75,
       "original": 0,
-      "url": "https://slickdeals.net/f/20579937-c-c-california-soft-microfiber-comforter-any-size-various-colors-18-99-free-pickup-at-macys-or-free-shipping-on-39?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20579214-home-accents-holiday-7-5-ft-summit-twinkling-pine-led-pre-lit-tree-t12-49-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
+      "created": 1798075926873
     },
     {
-      "id": "https://slickdeals.net/f/20579931-cyberpowerpc-gaming-pc-intel-core-ultra-7-270k-plus-rtx-5070-ti-32gb-ram-2tb-ssd-white-2600-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "CyberPowerPC Gaming PC: Intel Core Ultra 7 270K Plus, RTX 5070 Ti, 32GB RAM, 2TB SSD (White) $2600 + Free Shipping",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 2600.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20579931-cyberpowerpc-gaming-pc-intel-core-ultra-7-270k-plus-rtx-5070-ti-32gb-ram-2tb-ssd-white-2600-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
-    },
-    {
-      "id": "https://slickdeals.net/f/20579913-apple-iphone-air-us-version-256gb-esim-light-gold-for-at-t-renewed-us-version-esim?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Apple iPhone Air, US Version, 256GB, eSIM, Light Gold for AT&T (Renewed) | US Version, eSIM",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20579913-apple-iphone-air-us-version-256gb-esim-light-gold-for-at-t-renewed-us-version-esim?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
-    },
-    {
-      "id": "https://slickdeals.net/f/20579877-limited-stock-menards-flow-one-handle-pull-down-kitchen-faucet-49-99-free-shipping-to-store-50?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "[Limited Stock] Menards: Flow One-Handle Pull-Down Kitchen Faucet $49.99 + Free Shipping to Store $50",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
+      "id": "https://slickdeals.net/f/20561250-30-national-tree-company-pre-lit-crestwood-spruce-artificial-christmas-wreath-w-clear-lights-pinecones-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath $30",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
       "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 30.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20561250-30-national-tree-company-pre-lit-crestwood-spruce-artificial-christmas-wreath-w-clear-lights-pinecones-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075926873
+    },
+    {
+      "id": "https://slickdeals.net/f/20581290-aohi-youth-140w-pd-3-1-pps-gan-charger-100w-3-port-laptop-wall-charger-wall-charger-power-adapter-49-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "AOHI Youth 140W PD 3.1 PPS GaN+ Charger,100W 3-Port Laptop Wall Charger | Wall Charger Power Adapter $49.99",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Electronics",
       "channel": "online",
       "location": "",
       "price": 49.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20579877-limited-stock-menards-flow-one-handle-pull-down-kitchen-faucet-49-99-free-shipping-to-store-50?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20581290-aohi-youth-140w-pd-3-1-pps-gan-charger-100w-3-port-laptop-wall-charger-wall-charger-power-adapter-49-99?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740004
+      "created": 1798075927487
+    },
+    {
+      "id": "https://slickdeals.net/f/20581278-ugreen-nexode-air-65w-usb-c-gan-charger-for-iphone-18-pro-max-gray-60w-avs-fast-charging-for-iphone-duo-mini-size-1-22-1-30-1-59-in-24-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "UGREEN Nexode Air 65W USB C GaN Charger for iPhone 18 Pro Max, Gray | 60W AVS Fast Charging for iPhone Duo, Mini Size (1.22 × 1.30 × 1.59 in) $24.99",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 24.99,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20581278-ugreen-nexode-air-65w-usb-c-gan-charger-for-iphone-18-pro-max-gray-60w-avs-fast-charging-for-iphone-duo-mini-size-1-22-1-30-1-59-in-24-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075927487
+    },
+    {
+      "id": "https://slickdeals.net/f/20581263-genicook-9-piece-christmas-glass-snack-jar-set-w-silicone-lids-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "GENICOOK 9-Piece Christmas Glass Snack Jar Set w/ Silicone Lids $35.99 + Free Shipping",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 35.99,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20581263-genicook-9-piece-christmas-glass-snack-jar-set-w-silicone-lids-35-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075927488
+    },
+    {
+      "id": "https://slickdeals.net/f/20581239-honey-joy-kids-wooden-pretend-nail-salon-play-set-w-chair-stool-heart-pink-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "HONEY JOY Kids Wooden Pretend Nail Salon Play Set w/ Chair & Stool (Heart Pink) $47.99 + Free Shipping",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Furniture",
+      "channel": "online",
+      "location": "",
+      "price": 47.99,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20581239-honey-joy-kids-wooden-pretend-nail-salon-play-set-w-chair-stool-heart-pink-47-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075927488
+    },
+    {
+      "id": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Dairy queen- Free 50 bonus points to claim (email)",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -181,7 +196,7 @@
       "url": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20579031-free-epic-store-games-fortune-seller-pc-12-23-12-24?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -196,7 +211,7 @@
       "url": "https://slickdeals.net/f/20579031-free-epic-store-games-fortune-seller-pc-12-23-12-24?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +226,7 @@
       "url": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20575722-atom-tickets-free-movie-ticket-to-artificial?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +241,7 @@
       "url": "https://slickdeals.net/f/20575722-atom-tickets-free-movie-ticket-to-artificial?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20573862-free-epic-store-games-dungeon-clawler-pc-12-22-12-23?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +256,7 @@
       "url": "https://slickdeals.net/f/20573862-free-epic-store-games-dungeon-clawler-pc-12-22-12-23?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20568114-free-epic-store-games-demonic-mahjong-pc-12-21-12-22?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +271,7 @@
       "url": "https://slickdeals.net/f/20568114-free-epic-store-games-demonic-mahjong-pc-12-21-12-22?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +286,7 @@
       "url": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20565648-the-manly-manual-of-man-knowledge-50-practical-rules-for-life-defense-and-honor-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +301,7 @@
       "url": "https://slickdeals.net/f/20565648-the-manly-manual-of-man-knowledge-50-practical-rules-for-life-defense-and-honor-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +316,7 @@
       "url": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20563653-free-epic-store-games-graveyard-keeper-pc-12-20-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +331,7 @@
       "url": "https://slickdeals.net/f/20563653-free-epic-store-games-graveyard-keeper-pc-12-20-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740678
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +346,7 @@
       "url": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +361,7 @@
       "url": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +376,7 @@
       "url": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +391,7 @@
       "url": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +406,7 @@
       "url": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +421,7 @@
       "url": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20554014-the-jungle-book-a-classic-adventure-of-nature-and-belonging-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +436,7 @@
       "url": "https://slickdeals.net/f/20554014-the-jungle-book-a-classic-adventure-of-nature-and-belonging-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20553999-the-count-of-monte-cristo-alexandre-dumas-grapevine-press-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +451,7 @@
       "url": "https://slickdeals.net/f/20553999-the-count-of-monte-cristo-alexandre-dumas-grapevine-press-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20553993-the-complete-novels-mark-twain-american-classics-of-humor-adventure-social-satire-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,7 +466,7 @@
       "url": "https://slickdeals.net/f/20553993-the-complete-novels-mark-twain-american-classics-of-humor-adventure-social-satire-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20550249-for-prime-members-amazon-luna-digital-games-the-coma-2b-catacomb?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -466,7 +481,7 @@
       "url": "https://slickdeals.net/f/20550249-for-prime-members-amazon-luna-digital-games-the-coma-2b-catacomb?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20548698-free-epic-store-games-my-time-at-sandrock-pc-the-dark-meadow-ios-android-12-17-12-18?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -481,7 +496,7 @@
       "url": "https://slickdeals.net/f/20548698-free-epic-store-games-my-time-at-sandrock-pc-the-dark-meadow-ios-android-12-17-12-18?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20545749-apple-tv-three-month-free-trial-on-fire?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -496,7 +511,7 @@
       "url": "https://slickdeals.net/f/20545749-apple-tv-three-month-free-trial-on-fire?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20540481-courier-of-the-dead-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -511,7 +526,7 @@
       "url": "https://slickdeals.net/f/20540481-courier-of-the-dead-pcdd-epic-games-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     },
     {
       "id": "https://slickdeals.net/f/20539326-chatgpt-for-teachers-free?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -526,22 +541,7 @@
       "url": "https://slickdeals.net/f/20539326-chatgpt-for-teachers-free?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
-    },
-    {
-      "id": "https://slickdeals.net/f/20537907-bunnyhop-free-on-epic-store-ends-dec-31st?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Bunnyhop - free on Epic Store - ends Dec 31st",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20537907-bunnyhop-free-on-epic-store-ends-dec-31st?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798052740679
+      "created": 1798075928001
     }
   ]
 }

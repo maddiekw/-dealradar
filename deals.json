@@ -1,127 +1,262 @@
 {
-  "updated_at": "2026-12-29T07:20:08.063825+00:00",
+  "updated_at": "2026-12-29T17:22:30.389668+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20561136-select-locations-ryobi-hand-vacuum-accessory-kit-w-extension-wand-hose-more-19-95-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Select Locations: Ryobi Hand Vacuum Accessory Kit w/ Extension Wand, Hose & More $19.95 + Free S&H",
+      "id": "https://slickdeals.net/f/20588760-talix-zeta-240w-23450mah-3-port-portable-laptop-power-bank-80-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "3-Port TALIX Zeta 23,450mAh 240W Laptop Power Bank w/ TFT Display & USB-C Cable $80 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 80.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20588760-talix-zeta-240w-23450mah-3-port-portable-laptop-power-bank-80-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949461
+    },
+    {
+      "id": "https://slickdeals.net/f/20593611-hp-omen-transcend-14-laptop-14-120hz-3k-oled-ultra-9-285h-rtx-5070-32gb-ram-1900-1tb-ssd-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "HP OMEN Transcend 14 Laptop: 14\" 120Hz 3K OLED, Ultra 9 285H, RTX 5070, 32GB RAM $1900 (1TB SSD) + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Electronics",
+      "channel": "online",
+      "location": "",
+      "price": 1900.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20593611-hp-omen-transcend-14-laptop-14-120hz-3k-oled-ultra-9-285h-rtx-5070-32gb-ram-1900-1tb-ssd-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949461
+    },
+    {
+      "id": "https://slickdeals.net/f/20592849-holiday-living-24-pack-christmas-ornament-set-various-2-5?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Select Stores: 24-Pk. Holiday Living Christmas Ornament Set (various colors) $2.50 + Free Pickup",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 19.95,
+      "price": 2.5,
       "original": 0,
-      "url": "https://slickdeals.net/f/20561136-select-locations-ryobi-hand-vacuum-accessory-kit-w-extension-wand-hose-more-19-95-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20592849-holiday-living-24-pack-christmas-ornament-set-various-2-5?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949461
     },
     {
-      "id": "https://slickdeals.net/f/20601444-20-count-nespresso-original-ristretto-dark-roast-espresso-pods-9-93?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "20-Ct Nespresso Original Espresso Capsules $9.95",
+      "id": "https://slickdeals.net/f/20571225-37-quart-gourmia-french-door-digital-air-fryer-toaster-oven-w-12-cooking-functions-gtf3588s-105-95-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "37-Qt Gourmia French Door Digital Air Fryer Toaster Oven w/ 12 Cooking Functions $105.95 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Kitchen Appliances",
+      "channel": "online",
+      "location": "",
+      "price": 105.95,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20571225-37-quart-gourmia-french-door-digital-air-fryer-toaster-oven-w-12-cooking-functions-gtf3588s-105-95-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949462
+    },
+    {
+      "id": "https://slickdeals.net/f/20597565-edx-electric-standing-desk-sale-40-x-24-edx-electric-height-adjustable-standing-desk-various-colors-68-99-more-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Edx Electric Height Adjustable Standing Desk (Various) from $69 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Furniture",
+      "channel": "online",
+      "location": "",
+      "price": 69.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20597565-edx-electric-standing-desk-sale-40-x-24-edx-electric-height-adjustable-standing-desk-various-colors-68-99-more-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949462
+    },
+    {
+      "id": "https://slickdeals.net/f/20573361-geek-lighting-mens-reversible-bomber-jacket-lightweight-windbreaker-zip-up-casual-stylish-coat-outdoor-flight-pilot-jacket-19-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "GEEK LIGHTING Men's Lightweight Reversible Zip-Up Bomber Jacket $19.50 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 19.5,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20573361-geek-lighting-mens-reversible-bomber-jacket-lightweight-windbreaker-zip-up-casual-stylish-coat-outdoor-flight-pilot-jacket-19-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949462
+    },
+    {
+      "id": "https://slickdeals.net/f/20580204-excellent-refurb-roborock-qx-revo-robot-vacuum-mop-multifunctional-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 180.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20580204-excellent-refurb-roborock-qx-revo-robot-vacuum-mop-multifunctional-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949462
+    },
+    {
+      "id": "https://slickdeals.net/f/20585835-10-pack-phixbear-ultra-thin-adhesive-magnetic-cabinet-door-catches-black-9-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "10-Pk PHIXBEAR Ultra-Thin Adhesive Magnetic Cabinet Door Catches $9.95",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Furniture",
       "channel": "online",
       "location": "",
       "price": 9.95,
       "original": 0,
-      "url": "https://slickdeals.net/f/20601444-20-count-nespresso-original-ristretto-dark-roast-espresso-pods-9-93?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20585835-10-pack-phixbear-ultra-thin-adhesive-magnetic-cabinet-door-catches-black-9-95-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949462
     },
     {
-      "id": "https://slickdeals.net/f/20601009-dewalt-10-compartment-shallow-pro-small-parts-organizer-14-88-at-lowe-s-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "DEWALT 10-Compartment Shallow Pro Small Parts Organizer $14.90 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
+      "id": "https://slickdeals.net/f/20604444-beboncool-ps5-cooling-fan-stand-with-dual-controller-charging-dock-for-ps5-pro-slim-disc-digital-edition-29-98?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Beboncool PS5 Cooling Fan Stand with Dual Controller Charging Dock for PS5 Pro, Slim, Disc & Digital Edition $29.98",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 14.9,
+      "price": 29.98,
       "original": 0,
-      "url": "https://slickdeals.net/f/20601009-dewalt-10-compartment-shallow-pro-small-parts-organizer-14-88-at-lowe-s-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20604444-beboncool-ps5-cooling-fan-stand-with-dual-controller-charging-dock-for-ps5-pro-slim-disc-digital-edition-29-98?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949908
     },
     {
-      "id": "https://slickdeals.net/f/20589966-3-pack-sedona-kitchen-rectangular-borosilicate-glass-storage-container-set-2-7-cup-each-blue-or-red-10-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "3-Pk 2.7-Cup Sedona Kitchen Rectangular Glass Food Storage Containers (2 Colors) $11 + Free Pickup",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
+      "id": "https://slickdeals.net/f/20604438-safety-1st-360-degree-cool-mist-ultrasonic-humidifier-seafoam-17-49?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Safety 1st 360-Degree Cool Mist Ultrasonic Humidifier (Seafoam) $17.49",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 11.0,
+      "price": 17.49,
       "original": 0,
-      "url": "https://slickdeals.net/f/20589966-3-pack-sedona-kitchen-rectangular-borosilicate-glass-storage-container-set-2-7-cup-each-blue-or-red-10-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20604438-safety-1st-360-degree-cool-mist-ultrasonic-humidifier-seafoam-17-49?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949908
     },
     {
-      "id": "https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
-      "category": "Electronics",
+      "id": "https://slickdeals.net/f/20604417-u-by-bedsure-quilted-waterproof-mattress-topper-pad-full-13-99-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "U by Bedsure Quilted Waterproof Mattress Topper Pad: Full $13.99 + free Shipping w/ Walmart+ or $35+",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Furniture",
       "channel": "online",
       "location": "",
-      "price": 157.3,
+      "price": 13.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20604417-u-by-bedsure-quilted-waterproof-mattress-topper-pad-full-13-99-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949908
     },
     {
-      "id": "https://slickdeals.net/f/20598486-refurbished-de-longhi-magnifica-evo-automatic-espresso-machine-w-frother-244-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Refurb: De'Longhi Magnifica Evo Automatic Espresso Machine w/ Frother $245 + Free S&H w/ Prime",
-      "store": "Reported on Slickdeals Frontpage",
-      "source": "Slickdeals Frontpage",
+      "id": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Labor Saving Arm Jack, 2 Pack Furniture Lifter Tool w/ Promo Code $21.62 w/ Prime",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Furniture",
+      "channel": "online",
+      "location": "",
+      "price": 21.62,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949908
+    },
+    {
+      "id": "https://slickdeals.net/f/20604384-flexispot-e6g-cyberx-55-rgb-led-electric-heavy-duty-gaming-standing-desk-with-3-stage-motor-and-352lb-capacity-350-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "FLEXISPOT E6G CyberX 55\" RGB LED Electric Heavy Duty Gaming Standing Desk with 3 Stage Motor and 352lb Capacity $350.99 + Free Shipping",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Furniture",
+      "channel": "online",
+      "location": "",
+      "price": 350.99,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20604384-flexispot-e6g-cyberx-55-rgb-led-electric-heavy-duty-gaming-standing-desk-with-3-stage-motor-and-352lb-capacity-350-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949908
+    },
+    {
+      "id": "https://slickdeals.net/f/20604366-8-2-holiday-time-indoor-battery-operated-led-paper-ornament-christmas-garland-3-39-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "8.2' Holiday Time Indoor Battery-Operated LED Paper Ornament Christmas Garland $3.39 + Free Shipping w/ Walmart+ or $35+",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 3.39,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20604366-8-2-holiday-time-indoor-battery-operated-led-paper-ornament-christmas-garland-3-39-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564949908
+    },
+    {
+      "id": "https://slickdeals.net/f/20604357-4-count-linkind-a15-e26-led-refrigerator-light-bulbs-5000k-daylight-600-lumens-7-99-2-25-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "4-Count Linkind A15 E26 LED Refrigerator Light Bulbs (5000K Daylight, 600 Lumens) $7.99 ($2.25 each) + Free Shipping w/ Prime or on $35+",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
       "category": "Kitchen Appliances",
       "channel": "online",
       "location": "",
-      "price": 245.0,
+      "price": 7.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20598486-refurbished-de-longhi-magnifica-evo-automatic-espresso-machine-w-frother-244-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20604357-4-count-linkind-a15-e26-led-refrigerator-light-bulbs-5000k-daylight-600-lumens-7-99-2-25-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807107
+      "created": 1798564949908
     },
     {
-      "id": "https://slickdeals.net/f/20602617-legion-pro-7i-16-1600p-oled-240hz-intel-ultra-9-290hx-rtx-5090-32gb-ddr5-1tb-ssd-3899?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Legion Pro 7i: 16\" 1600p OLED 240Hz, intel Ultra 9 290HX, RTX 5090, 32GB DDR5, 1TB SSD $3899",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
-      "channel": "online",
-      "location": "",
-      "price": 3899.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20602617-legion-pro-7i-16-1600p-oled-240hz-intel-ultra-9-290hx-rtx-5090-32gb-ddr5-1tb-ssd-3899?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807542
-    },
-    {
-      "id": "https://slickdeals.net/f/20602605-workpro-6-piece-magnetic-screwdriver-set-w-wall-mount-organizer-6-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "WORKPRO 6-Piece Magnetic Screwdriver Set w/ Wall-Mount Organizer $6.99 + Free Shipping w/ Walmart+ or on $35+",
+      "id": "https://slickdeals.net/f/20604354-over-the-door-shoe-organizer-for-closet-with-large-deep-pockets-w-promo-code-11-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Over The Door Shoe Organizer for Closet with Large Deep Pockets w/ Promo Code $11.99 w/ Prime",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 6.99,
+      "price": 11.99,
       "original": 0,
-      "url": "https://slickdeals.net/f/20602605-workpro-6-piece-magnetic-screwdriver-set-w-wall-mount-organizer-6-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20604354-over-the-door-shoe-organizer-for-closet-with-large-deep-pockets-w-promo-code-11-99-w-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528807543
+      "created": 1798564949908
+    },
+    {
+      "id": "https://slickdeals.net/f/20604054-free-epic-store-games-the-survivalists-pc-12-29-12-30?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Free Epic Store Games - The Survivalists (PC) - (12/29 - 12/30)",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20604054-free-epic-store-games-the-survivalists-pc-12-29-12-30?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20599473-free-epic-store-games-alien-isolation-pc-12-28-12-29?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -136,7 +271,7 @@
       "url": "https://slickdeals.net/f/20599473-free-epic-store-games-alien-isolation-pc-12-28-12-29?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20598861-two-skateboards-driving-simulator-free-on-epic-store-jan-11?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -151,7 +286,7 @@
       "url": "https://slickdeals.net/f/20598861-two-skateboards-driving-simulator-free-on-epic-store-jan-11?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20597166-free-personalized-children-s-storybook-from-magicbook-first-2-500?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -166,7 +301,7 @@
       "url": "https://slickdeals.net/f/20597166-free-personalized-children-s-storybook-from-magicbook-first-2-500?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20595366-exit-limbo-opening-free-on-indiegala?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -181,7 +316,7 @@
       "url": "https://slickdeals.net/f/20595366-exit-limbo-opening-free-on-indiegala?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20589441-the-seven-enchantments-free-on-epic-store-ends-dec-29?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -196,7 +331,7 @@
       "url": "https://slickdeals.net/f/20589441-the-seven-enchantments-free-on-epic-store-ends-dec-29?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20588319-a-discovery-of-witches-s01e01-free-to-watch-on-amazon-prime-video-or-youtube?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +346,7 @@
       "url": "https://slickdeals.net/f/20588319-a-discovery-of-witches-s01e01-free-to-watch-on-amazon-prime-video-or-youtube?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20587938-memoria-giveaway-on-gog-expires-on-dec-27?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +361,7 @@
       "url": "https://slickdeals.net/f/20587938-memoria-giveaway-on-gog-expires-on-dec-27?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20587917-harriet-beecher-stowe-the-complete-novels-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +376,7 @@
       "url": "https://slickdeals.net/f/20587917-harriet-beecher-stowe-the-complete-novels-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20587911-the-scarlet-letter-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +391,7 @@
       "url": "https://slickdeals.net/f/20587911-the-scarlet-letter-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20587110-stuff-your-kindle-free-young-adult-coming-of-age-new-adult-day-e-books-mostly-independent-authors?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +406,7 @@
       "url": "https://slickdeals.net/f/20587110-stuff-your-kindle-free-young-adult-coming-of-age-new-adult-day-e-books-mostly-independent-authors?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20583969-free-epic-store-games-sea-of-stars-sunset-edition-pc-calico-ios-android-12-24-12-25?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +421,7 @@
       "url": "https://slickdeals.net/f/20583969-free-epic-store-games-sea-of-stars-sunset-edition-pc-calico-ios-android-12-24-12-25?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20583447-vampire-for-hire-more-free-jr-rain-kindle-box-sets?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +436,7 @@
       "url": "https://slickdeals.net/f/20583447-vampire-for-hire-more-free-jr-rain-kindle-box-sets?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20583021-list-of-free-kindle-e-books-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +451,7 @@
       "url": "https://slickdeals.net/f/20583021-list-of-free-kindle-e-books-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20581332-free-steam-games?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +466,7 @@
       "url": "https://slickdeals.net/f/20581332-free-steam-games?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +481,7 @@
       "url": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +496,7 @@
       "url": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +511,7 @@
       "url": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +526,7 @@
       "url": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +541,7 @@
       "url": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +556,7 @@
       "url": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,7 +571,7 @@
       "url": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -451,7 +586,7 @@
       "url": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -466,7 +601,7 @@
       "url": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     },
     {
       "id": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -481,22 +616,7 @@
       "url": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
-    },
-    {
-      "id": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Stuff Your Kindle: Free Independent Author ebooks: Fantasy+ Sci-Fi ebooks",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20554041-stuff-your-kindle-free-independent-author-ebooks-fantasy-sci-fi-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798528808063
+      "created": 1798564950389
     }
   ]
 }

@@ -1,97 +1,157 @@
 {
-  "updated_at": "2027-01-02T06:41:21.727943+00:00",
+  "updated_at": "2027-01-02T16:23:50.960691+00:00",
   "source_type": "community-reported RSS",
   "errors": [],
   "deals": [
     {
-      "id": "https://slickdeals.net/f/20615658-mac-mini-apple-m6-chip-16gb-ram-256gb-ssd-699-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Costco Members: Apple Mac mini Desktop: M6 12-Core, 16GB RAM, 256GB SSD $700 + Free S&H",
+      "id": "https://slickdeals.net/f/20617191-miele-classic-c1-pure-suction-bagged-canister-vacuum-graphite-grey-274-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Miele Classic C1 Pure Suction Bagged Canister Vacuum (Graphite Grey) $275 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 275.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20617191-miele-classic-c1-pure-suction-bagged-canister-vacuum-graphite-grey-274-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798907030306
+    },
+    {
+      "id": "https://slickdeals.net/f/20615703-ac-1462-58-sony-77-inch-bravia-6-oled-4k-hdr-smart-google-tv-with-gemini-k-77a60-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Sony 77\" BRAVIA 6 OLED 4K HDR Smart Google TV with Gemini $1361.45 + Free S&H",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 700.0,
+      "price": 1361.45,
       "original": 0,
-      "url": "https://slickdeals.net/f/20615658-mac-mini-apple-m6-chip-16gb-ram-256gb-ssd-699-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20615703-ac-1462-58-sony-77-inch-bravia-6-oled-4k-hdr-smart-google-tv-with-gemini-k-77a60-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872080779
+      "created": 1798907030306
     },
     {
-      "id": "https://slickdeals.net/f/20618010-costco-com-asus-zenbook-duo-14-dual-touchscreen-displays-copilot-pc-laptop-intel-core-ultra-x9-388h-dual-14-oled-3k-144hz-displays-1tb-ssd-windows-11-home-1999-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Costco: ASUS Zenbook DUO Laptop: Dual 14\" OLED, Core Ultra X9 388H, 32GB, 1TB $2000 + $15 S&H",
+      "id": "https://slickdeals.net/f/20619114-woot-kitchen-knives-cutlery-items-starting-at-9-99-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Woot! Kitchen Knives & Cutlery Items: OOU Round Knife Block $10 & More + Free S&H w/ Prime",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 10.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20619114-woot-kitchen-knives-cutlery-items-starting-at-9-99-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798907030306
+    },
+    {
+      "id": "https://slickdeals.net/f/20580204-excellent-refurb-roborock-qx-revo-robot-vacuum-mop-multifunctional-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
+      "store": "Reported on Slickdeals Frontpage",
+      "source": "Slickdeals Frontpage",
+      "category": "Home Goods",
+      "channel": "online",
+      "location": "",
+      "price": 180.0,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20580204-excellent-refurb-roborock-qx-revo-robot-vacuum-mop-multifunctional-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798907030307
+    },
+    {
+      "id": "https://slickdeals.net/f/20614755-25l-dakine-tardy-slip-rolltop-laptop-backpack-chimera-white-24-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "25L Dakine Tardy Slip Rolltop Laptop Backpack (Chimera/ White) $25 + Free S&H w/ Prime",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 2000.0,
+      "price": 25.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20618010-costco-com-asus-zenbook-duo-14-dual-touchscreen-displays-copilot-pc-laptop-intel-core-ultra-x9-388h-dual-14-oled-3k-144hz-displays-1tb-ssd-windows-11-home-1999-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20614755-25l-dakine-tardy-slip-rolltop-laptop-backpack-chimera-white-24-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872080779
+      "created": 1798907030307
     },
     {
-      "id": "https://slickdeals.net/f/20616930-costco-free-shipping-tcl-85-class-q77l-series-4k-uhd-qled-smart-tv-allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage-499-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "title": "Costco Members: 85\" TCL Q77L Series 4K UHD QLED TV w/ 5-Yr Warranty $500 + Free S&H",
+      "id": "https://slickdeals.net/f/20615055-costco-members-tcl-75-class-qm7l-pro-series-4k-uhd-sqd-mini-led-smart-tv-5-yr-coverage-1199-99-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "title": "Costco Members: 75\" TCL QM7L Pro SQD-Mini LED 4K Google TV w/ 5-Yr Warranty $1200 + Free Delivery",
       "store": "Reported on Slickdeals Frontpage",
       "source": "Slickdeals Frontpage",
       "category": "Electronics",
       "channel": "online",
       "location": "",
-      "price": 500.0,
+      "price": 1200.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20616930-costco-free-shipping-tcl-85-class-q77l-series-4k-uhd-qled-smart-tv-allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage-499-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20615055-costco-members-tcl-75-class-qm7l-pro-series-4k-uhd-sqd-mini-led-smart-tv-5-yr-coverage-1199-99-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872080779
+      "created": 1798907030307
     },
     {
-      "id": "https://slickdeals.net/f/20619114-woot-kitchen-knives-cutlery-items-starting-at-7-99-f-s-with-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Woot! Kitchen Knives & Cutlery Items: Starting at $7.99 + F/S with Prime",
+      "id": "https://slickdeals.net/f/20620074-all-clad-factory-seconds-sale-cookware-bakeware-up-to-70-off?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "All-Clad Factory Seconds Sale: Cookware & Bakeware up to 70% Off",
+      "store": "Reported on Slickdeals Hot Deals",
+      "source": "Slickdeals Hot Deals",
+      "category": "Kitchen Appliances",
+      "channel": "online",
+      "location": "",
+      "price": null,
+      "original": 0,
+      "url": "https://slickdeals.net/f/20620074-all-clad-factory-seconds-sale-cookware-bakeware-up-to-70-off?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "status": "unverified",
+      "notes": "Community-reported deal; price, stock and eligibility not verified.",
+      "created": 1798907030629
+    },
+    {
+      "id": "https://slickdeals.net/f/20619969-dewalt-dcv517b-portable-vacuum-20v-max-0-5-gal-hepa-filter-cordless-wet-dry-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "DEWALT DCV517B Portable Vacuum 20V MAX 0.5 gal HEPA Filter Cordless Wet/Dry $99",
       "store": "Reported on Slickdeals Hot Deals",
       "source": "Slickdeals Hot Deals",
       "category": "Home Goods",
       "channel": "online",
       "location": "",
-      "price": 7.99,
+      "price": 99.0,
       "original": 0,
-      "url": "https://slickdeals.net/f/20619114-woot-kitchen-knives-cutlery-items-starting-at-7-99-f-s-with-prime?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20619969-dewalt-dcv517b-portable-vacuum-20v-max-0-5-gal-hepa-filter-cordless-wet-dry-99?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081239
+      "created": 1798907030630
     },
     {
-      "id": "https://slickdeals.net/f/20619033-tcl-98-class-q6-series-4k-uhd-qled-smart-google-tv-2024-1199-99?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "TCL 98\" Class Q6-Series 4K UHD QLED Smart Google TV (2024) $1199.99",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Electronics",
+      "id": "https://slickdeals.net/f/20619483-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Collection of Free Kindle eBooks",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
       "channel": "online",
       "location": "",
-      "price": 1199.99,
+      "price": null,
       "original": 0,
-      "url": "https://slickdeals.net/f/20619033-tcl-98-class-q6-series-4k-uhd-qled-smart-google-tv-2024-1199-99?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20619483-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081239
+      "created": 1798907030960
     },
     {
-      "id": "https://slickdeals.net/f/20619018-coddle-cameron-fabric-pull-out-sleeper-sofa-with-reversible-storage-chaise-taupe-899?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Coddle Cameron Fabric Pull-Out Sleeper Sofa with Reversible Storage Chaise, Taupe $899",
-      "store": "Reported on Slickdeals Hot Deals",
-      "source": "Slickdeals Hot Deals",
-      "category": "Furniture",
+      "id": "https://slickdeals.net/f/20619243-free-kindle-books-january-2027-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "title": "Free Kindle Books - January 2027 First Reads - For Amazon Prime Members",
+      "store": "Reported on Slickdeals Freebies",
+      "source": "Slickdeals Freebies",
+      "category": "Freebies",
       "channel": "online",
       "location": "",
-      "price": 899.0,
+      "price": null,
       "original": 0,
-      "url": "https://slickdeals.net/f/20619018-coddle-cameron-fabric-pull-out-sleeper-sofa-with-reversible-storage-chaise-taupe-899?utm_source=rss&utm_content=&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20619243-free-kindle-books-january-2027-first-reads-for-amazon-prime-members?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081240
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20614440-peacock-premium-2-month-subscription-exp-12-31-26?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -106,7 +166,7 @@
       "url": "https://slickdeals.net/f/20614440-peacock-premium-2-month-subscription-exp-12-31-26?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20612337-free-epic-store-games-payday-3-pc-12-31-1-7?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -121,7 +181,7 @@
       "url": "https://slickdeals.net/f/20612337-free-epic-store-games-payday-3-pc-12-31-1-7?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20608701-playstation-plus-january-monthly-games-ghost-of-y-tei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter-available-1-5?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -136,7 +196,7 @@
       "url": "https://slickdeals.net/f/20608701-playstation-plus-january-monthly-games-ghost-of-y-tei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter-available-1-5?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20608299-anna-s-quest-free-via-gog?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -151,7 +211,7 @@
       "url": "https://slickdeals.net/f/20608299-anna-s-quest-free-via-gog?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20607450-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -166,7 +226,7 @@
       "url": "https://slickdeals.net/f/20607450-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20604633-construction-simulator-3-gog-is-free-on-prime-gaming?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -181,7 +241,7 @@
       "url": "https://slickdeals.net/f/20604633-construction-simulator-3-gog-is-free-on-prime-gaming?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20598861-two-skateboards-driving-simulator-free-on-epic-store-jan-11?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -196,7 +256,7 @@
       "url": "https://slickdeals.net/f/20598861-two-skateboards-driving-simulator-free-on-epic-store-jan-11?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20597166-free-personalized-children-s-storybook-from-magicbook-first-2-500?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -211,7 +271,7 @@
       "url": "https://slickdeals.net/f/20597166-free-personalized-children-s-storybook-from-magicbook-first-2-500?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20595366-exit-limbo-opening-free-on-indiegala?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -226,7 +286,7 @@
       "url": "https://slickdeals.net/f/20595366-exit-limbo-opening-free-on-indiegala?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20588319-a-discovery-of-witches-s01e01-free-to-watch-on-amazon-prime-video-or-youtube?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -241,7 +301,7 @@
       "url": "https://slickdeals.net/f/20588319-a-discovery-of-witches-s01e01-free-to-watch-on-amazon-prime-video-or-youtube?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20587917-harriet-beecher-stowe-the-complete-novels-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -256,7 +316,7 @@
       "url": "https://slickdeals.net/f/20587917-harriet-beecher-stowe-the-complete-novels-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20587911-the-scarlet-letter-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -271,7 +331,7 @@
       "url": "https://slickdeals.net/f/20587911-the-scarlet-letter-kindle-edition?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20583447-vampire-for-hire-more-free-jr-rain-kindle-box-sets?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -286,7 +346,7 @@
       "url": "https://slickdeals.net/f/20583447-vampire-for-hire-more-free-jr-rain-kindle-box-sets?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20583021-list-of-free-kindle-e-books-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -301,7 +361,7 @@
       "url": "https://slickdeals.net/f/20583021-list-of-free-kindle-e-books-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20581332-free-steam-games?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -316,7 +376,7 @@
       "url": "https://slickdeals.net/f/20581332-free-steam-games?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -331,7 +391,7 @@
       "url": "https://slickdeals.net/f/20580048-dairy-queen-free-50-bonus-points-to-claim-email?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -346,7 +406,7 @@
       "url": "https://slickdeals.net/f/20579322-for-prime-members-amazon-luna-digital-games-unrailed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -361,7 +421,7 @@
       "url": "https://slickdeals.net/f/20578170-collection-of-40-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -376,7 +436,7 @@
       "url": "https://slickdeals.net/f/20566896-world-of-football-free-on-steam-previously-paid?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -391,7 +451,7 @@
       "url": "https://slickdeals.net/f/20563680-free-epic-store-games-firestone-holiday-giveaway-pc-macos-android-infinity-nikki-bundle-pc-arknights-endfield-bundle-pc-fall-guys-snug-sundae-cosmetic-pc?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -406,7 +466,7 @@
       "url": "https://slickdeals.net/f/20560959-free-classic-ebooks-at-project-gutenberg-no-account-needed?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -421,7 +481,7 @@
       "url": "https://slickdeals.net/f/20559789-ryan-cahill-the-bound-and-the-broken-ebook-free-on-amazon-until-12-20?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     },
     {
       "id": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
@@ -436,37 +496,7 @@
       "url": "https://slickdeals.net/f/20554596-collection-of-free-kindle-ebooks?utm_source=rss&utm_content=&utm_medium=RSS2",
       "status": "unverified",
       "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
-    },
-    {
-      "id": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "Circle Empires (PC/GOG Digital Download) FREE via GOG (Valid thru 12/21)",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": null,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20554572-circle-empires-pc-gog-digital-download-free-via-gog-valid-thru-12-21?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
-    },
-    {
-      "id": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "title": "FCBD 2015: Secret Wars #0 (Secret Wars (2015-2016) KINDLE) $0",
-      "store": "Reported on Slickdeals Freebies",
-      "source": "Slickdeals Freebies",
-      "category": "Freebies",
-      "channel": "online",
-      "location": "",
-      "price": 0.0,
-      "original": 0,
-      "url": "https://slickdeals.net/f/20554413-fcbd-2015-secret-wars-0-secret-wars-2015-2016-kindle-0?utm_source=rss&utm_content=&utm_medium=RSS2",
-      "status": "unverified",
-      "notes": "Community-reported deal; price, stock and eligibility not verified.",
-      "created": 1798872081727
+      "created": 1798907030960
     }
   ]
 }
